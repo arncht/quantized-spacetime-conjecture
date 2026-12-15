@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Ha hivatkozol erre a munkára, kérlek így tedd."
+title: "Kvantált téridő-sejtés (QSC) – Quantized Spacetime Conjecture"
+authors:
+  - family-names: Lovas
+    given-names: Arnold
+date-released: 2026-12-15
+version: "0.1"
+license: CC-BY-4.0
+keywords:
+  - quantized spacetime
+  - gravitation
+  - cosmology
+  - conjecture
