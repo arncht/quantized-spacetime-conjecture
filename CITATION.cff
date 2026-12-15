@@ -6,6 +6,8 @@ authors:
   - family-names: Lovas
     given-names: Arnold
 version: "0.1"
+date-released: 2026-12-15
+doi: 10.5281/zenodo.25231906
 license: CC-BY-4.0
 repository-code: "https://github.com/arncht/quantized-spacetime-conjecture"
 keywords:

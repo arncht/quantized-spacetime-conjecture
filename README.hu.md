@@ -2,6 +2,8 @@
 
 **Quantized Spacetime Conjecture** · Lovas Arnold · 2026. december · [English version](README.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25231906.svg)](https://doi.org/10.5281/zenodo.25231906)
+
 > A tér nem passzív háttér, hanem véges méretű, rugalmas, deformálható térkvantumok hézagmentes közege. A gravitáció, a fény, az anyag és a kozmikus tágulás ennek az egyetlen közegnek a viselkedéséből következik.
 
 Ez egy **sejtés**, nem bizonyított elmélet. Ez a repó leírja az alapfeltevéseket, ábrákkal bemutatja a tipikus fizikai helyzeteket, és tartalmazza azokat a számításokat, amelyekkel a sejtés jóslatait a mai mérésekkel össze lehet vetni. A számítások kódja a [`scripts/`](scripts/) mappában van, a részletes levezetések a [`docs/szamitasok.md`](docs/szamitasok.md) fájlban, a sejtés 2019 óta tartó fejlődése a [`docs/fejlodes.md`](docs/fejlodes.md) fájlban.
@@ -214,4 +216,4 @@ A sejtés célja nem a szerző igazolása, hanem az, hogy kiderüljön: igaz-e. 
 
 ## Hivatkozás és licenc
 
-A szöveg és az ábrák [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licenc alatt használhatók, a kód MIT licenc alatt. Hivatkozáshoz lásd a [`CITATION.cff`](CITATION.cff) fájlt.
+A szöveg és az ábrák [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licenc alatt használhatók, a kód MIT licenc alatt. Hivatkozáshoz lásd a [`CITATION.cff`](CITATION.cff) fájlt, vagy használd a [10.5281/zenodo.25231906](https://doi.org/10.5281/zenodo.25231906) DOI-t, amely mindig a legújabb változatra mutat.

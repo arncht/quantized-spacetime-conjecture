@@ -2,6 +2,8 @@
 
 **Kvantált téridő-sejtés** · Arnold Lovas · December 2026 · [Magyar változat](README.hu.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25231906.svg)](https://doi.org/10.5281/zenodo.25231906)
+
 > Space is not a passive background but a gap-free medium of finite, elastic, deformable space quanta. Gravity, light, matter and cosmic expansion all follow from the behaviour of this single medium.
 
 This is a **conjecture**, not a proven theory. This repository describes its assumptions, illustrates typical physical situations with figures, and contains the calculations that compare its predictions with today's measurements. The code is in [`scripts/`](scripts/), the detailed derivations in [`docs/en/calculations.md`](docs/en/calculations.md), and the development of the conjecture since 2019 in [`docs/en/history.md`](docs/en/history.md).
@@ -214,4 +216,4 @@ Comments, refutations and corrections are welcome as issues or pull requests.
 
 ## Citation and licence
 
-Text and figures are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the code under MIT. For citation see [`CITATION.cff`](CITATION.cff).
+Text and figures are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the code under MIT. For citation see [`CITATION.cff`](CITATION.cff) or use the DOI [10.5281/zenodo.25231906](https://doi.org/10.5281/zenodo.25231906), which always points to the latest version.
