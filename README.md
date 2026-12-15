@@ -1,217 +1,217 @@
-# Kvantált téridő-sejtés (QSC)
+# Quantized Spacetime Conjecture (QSC)
 
-**Quantized Spacetime Conjecture** · Lovas Arnold · 2026. december · [English version](README.en.md)
+**Kvantált téridő-sejtés** · Arnold Lovas · December 2026 · [Magyar változat](README.hu.md)
 
-> A tér nem passzív háttér, hanem véges méretű, rugalmas, deformálható térkvantumok hézagmentes közege. A gravitáció, a fény, az anyag és a kozmikus tágulás ennek az egyetlen közegnek a viselkedéséből következik.
+> Space is not a passive background but a gap-free medium of finite, elastic, deformable space quanta. Gravity, light, matter and cosmic expansion all follow from the behaviour of this single medium.
 
-Ez egy **sejtés**, nem bizonyított elmélet. Ez a repó leírja az alapfeltevéseket, ábrákkal bemutatja a tipikus fizikai helyzeteket, és tartalmazza azokat a számításokat, amelyekkel a sejtés jóslatait a mai mérésekkel össze lehet vetni. A számítások kódja a [`scripts/`](scripts/) mappában van, a részletes levezetések a [`docs/szamitasok.md`](docs/szamitasok.md) fájlban, a sejtés 2019 óta tartó fejlődése a [`docs/fejlodes.md`](docs/fejlodes.md) fájlban.
+This is a **conjecture**, not a proven theory. This repository describes its assumptions, illustrates typical physical situations with figures, and contains the calculations that compare its predictions with today's measurements. The code is in [`scripts/`](scripts/), the detailed derivations in [`docs/en/calculations.md`](docs/en/calculations.md), and the development of the conjecture since 2019 in [`docs/en/history.md`](docs/en/history.md).
 
-## A szerzőről
+## About the author
 
-Nem vagyok fizikus, és nincs fizikai végzettségem. A sejtés ötletelésen, logikai gondolkodáson és következtetéseken alapul: hét éve próbálom egy olyan képpé összerakni, amely a lehető legtöbb jelenségre választ ad. A számításokat mesterséges intelligencia segítségével végeztem, ezért hibák lehetnek bennük.
+I am not a physicist and have no degree in physics. The conjecture is based on brainstorming, logical reasoning and inference: for seven years I have been trying to assemble a picture that answers as many phenomena as possible. The calculations were done with the help of artificial intelligence, so they may contain errors.
 
-Abban a reményben teszem közzé, hogy valakinek, aki ért hozzá, megtetszik, és továbbviszi, kijavítja vagy megcáfolja. Mindhárom eredménynek örülnék.
+I am publishing it in the hope that someone who understands the field will find it interesting and take it further, correct it or refute it. I would be glad of any of the three.
 
 ## Ars poetica
 
-Meggyőződésem, hogy a világ megfigyelhető komplexitása mögött egyszerű, fundamentális összefüggések húzódhatnak meg. Ezek számtalanszor ismétlődő alkalmazása és kölcsönhatása olyan összetett struktúrákat hozhat létre, amelyekben az eredeti szabályok egyszerűsége már nehezen felismerhető.
+I am convinced that simple, fundamental relationships may lie behind the observable complexity of the world. Applied and interacting countless times, they can create structures so complex that the simplicity of the original rules is hard to recognise.
 
-Programozóként a természet megismerését egyfajta visszafejtési (reverse engineering) feladatként közelítem meg. A megfigyelhető jelenségekből kiindulva azokat az egyszerű, közös mechanizmusokat keresem, amelyekből a világ jelenlegi működése levezethető lehet.
+As a programmer, I approach understanding nature as a kind of reverse-engineering task. Starting from observable phenomena, I look for the simple, shared mechanisms from which the present workings of the world might be derived.
 
-A QSC célja ezért nem újabb, egymástól független fizikai törvények megalkotása, hanem annak vizsgálata, hogy a tér, az idő, az anyag és kölcsönhatásaik visszavezethetők-e egyetlen fundamentális struktúrára és néhány egyszerű működési szabályra.
+The aim of QSC is therefore not to create new, mutually independent laws of physics, but to examine whether space, time, matter and their interactions can be traced back to a single fundamental structure and a few simple operating rules.
 
-A projekt nem egy kész fizikai elmélet, hanem e gondolat mentén végzett nyílt, folyamatosan fejlődő vizsgálódás.
+The project is not a finished physical theory but an open, continuously evolving investigation along this idea.
 
-## Röviden
+## In short
 
-- A QSC a Naprendszer összes gravitációs tesztjét pontosan visszaadja: a Merkúr perihéliumát (42,98″/évszázad), a fényelhajlást (1,751″) és a Shapiro-késést.
-- A gyorsuló tágulásra sötét energia nélkül ad magyarázatot: az anyagban gazdag régiókban (falak) lassabbak az órák, mint az üregekben. A 1580 Pantheon+ szupernóván ez Δχ² = 6,3-mal marad el a standard modelltől.
-- Hét új, a standard modellben nem szereplő jóslatot ad, és egyik számítás sem ütközik mért értékkel.
+- QSC reproduces all Solar System tests of gravity exactly: Mercury's perihelion advance (42.98″/century), light deflection (1.751″) and the Shapiro delay.
+- It explains the accelerating expansion without dark energy: clocks run slower in matter-rich regions (walls) than in voids. On 1580 Pantheon+ supernovae this falls short of the standard model by only Δχ² = 6.3.
+- It makes seven new predictions not contained in the standard model, and no calculation conflicts with a measured value.
 
-## Alapfeltevések
+## Assumptions
 
-| Jel | Feltevés |
+| Label | Assumption |
 | --- | --- |
-| A1 | A tér hézagmentes, rugalmas, deformálható térkvantumokból áll. Az anyagmentes tér a **Vákuum II**. |
-| A2 | Minden kvantumnak van térfogata, alakja (összenyomás, nyírás, csavarodás) és hőmérséklete. |
-| A3 | Az anyag kiszorítja és deformálja a kvantumokat: a test közelében összenyomottabbak. |
-| A4 | A gravitáció csak az összenyomódásból ered: minden, ami a kvantumokon halad, a deformációt követi. |
-| A5 | A fundamentális idő a gerjesztés-átadás üteme. Ez az összenyomott kvantumokban lassabb. |
-| A6 | A kvantumok mérete fordítottan arányos a hőmérsékletükkel, és a hőjüket a növekedésükre fordítják. |
-| A7 | A fény a kvantumok belsején át, irányfüggetlenül terjedő gerjesztés. |
-| A8 | A gravitációs hullám a deformáció továbbterjedése; a forgó test nyírja és csavarja a kvantumokat. |
-| A9 | Az anyagi struktúrák nem követik a kvantumok növekedését. |
-| A10 | Az anyag a kvantumközeg stabil, összenyomott és elcsavart **csomója**. |
+| A1 | Space consists of gap-free, elastic, deformable space quanta. Matter-free space is **Vacuum II**. |
+| A2 | Every quantum has a volume, a shape (compression, shear, twist) and a temperature. |
+| A3 | Matter displaces and deforms the quanta: they are more compressed near a body. |
+| A4 | Gravity arises only from this compression: everything moving through the quanta follows the deformation. |
+| A5 | Fundamental time is the rate of excitation transfer, which is slower in compressed quanta. |
+| A6 | The size of the quanta is inversely proportional to their temperature, and they spend their heat on growing. |
+| A7 | Light is an excitation travelling through the interior of the quanta, with no preferred direction. |
+| A8 | A gravitational wave is a propagating deformation; a rotating body shears and twists the quanta. |
+| A9 | Material structures do not follow the growth of the quanta. |
+| A10 | Matter is a stable, compressed and twisted **knot** of the quantum medium. |
 
-A kvantumok pontos alakja, abszolút mérete és rugalmassági állandói szándékosan nyitottak. Az ábrák szemléltetések, nem a kvantumok valódi geometriái.
+The exact shape, absolute size and elastic constants of the quanta are deliberately left open. The figures are illustrations, not the true geometry of the quanta.
 
-## Tipikus helyzetek
+## Typical situations
 
-### 1. Anyagmentes tér (Vákuum II)
+### 1. Empty space (Vacuum II)
 
-![Anyagmentes tér](abrak/01-vakuum.svg)
+![Empty space](abrak/en/01-vakuum.svg)
 
-Egyensúlyi állapotú, hézag nélkül illeszkedő térkvantumok. A szabálytalan cellák azt jelzik, hogy nincs kitüntetett rácsirány. A kvantumok mai mérete a mérések szerint legfeljebb kb. 4·10⁻²⁶ m.
+Space quanta in equilibrium, fitting together without gaps. The irregular cells indicate that there is no preferred lattice direction. Measurements limit today's quantum size to at most about 4·10⁻²⁶ m.
 
-### 2. Nyugalomban lévő test
+### 2. Body at rest
 
-![Nyugalomban lévő test](abrak/02-nyugvo-test.svg)
+![Body at rest](abrak/en/02-nyugvo-test.svg)
 
-Az anyag a közeg sűrű, csavart csomója. Körülötte a kvantumok a test felé lapulnak: sugárirányban egyre vékonyabb rétegek, oldalirányban változatlan szélesség. A sugárirányú méretarány:
+Matter is a dense, twisted knot of the medium. Around it the quanta flatten towards the body: ever thinner layers radially, unchanged width tangentially. The radial size ratio is
 
 $$\frac{\ell}{\ell_\infty}=1-\frac{2GM}{c^2r}$$
 
-### 3. Forgó test
+### 3. Rotating body
 
-![Forgó test](abrak/03-forgo-test.svg)
+![Rotating body](abrak/en/03-forgo-test.svg)
 
-A forgó test a környező kvantumokat elcsavarja. A csavarodás 1/r³ szerint gyengül, ami a Lense–Thirring-precesszió (frame dragging) távolságfüggése. A Gravity Probe B kb. 37 milliívmásodperc/év elfordulást mért.
+A rotating body twists the surrounding quanta. The twist falls off as 1/r³, the distance dependence of Lense–Thirring precession (frame dragging). Gravity Probe B measured about 37 milliarcseconds per year.
 
-### 4. Miért esik a kő?
+### 4. Why a stone falls
 
-![Miért esik a kő](abrak/04-eses.svg)
+![Why a stone falls](abrak/en/04-eses.svg)
 
-A kő belsejében folyamatos rezgés zajlik. A nagy test felé eső oldalon az összenyomott kvantumokban lassabb a gerjesztés-átadás, ezért a kő a lassabb oldal felé fordul, ahogy egy hullám a lassabb közeg felé hajlik. Ha az ütem a sugárirányú méretarány négyzetgyökével arányos, pontosan Newton törvénye jön ki:
+Inside the stone there is a continuous oscillation. On the side facing the large body, excitation transfer is slower in the compressed quanta, so the stone turns towards the slower side, just as a wave bends towards a slower medium. If the rate is proportional to the square root of the radial size ratio, Newton's law follows exactly:
 
 $$\vec g=-\frac{c^2}{2}\nabla\ln u\quad\Rightarrow\quad g=\frac{GM}{r^2}$$
 
-### 5. Fény egy test mellett
+### 5. Light passing a body
 
-![Fény egy test mellett](abrak/05-feny-elhajlas.svg)
+![Light passing a body](abrak/en/05-feny-elhajlas.svg)
 
-A fény sebessége a kvantumméret és az átadási ütem szorzata. A test közelében mindkettő kisebb, ezért a fény lassul, és a test felé hajlik. A Nap szélén ez 1,751″, pontosan a mért érték. Helyben mindig c-t mérünk, mert a vonalzó és az óra is ugyanannyit rövidül és lassul.
+The speed of light is the product of quantum size and transfer rate. Both are smaller near the body, so light slows down and bends towards it. At the Sun's limb this gives 1.751″, exactly the measured value. Locally we always measure c, because rulers and clocks shrink and slow by the same amount.
 
-### 6. Gravitációs hullám
+### 6. Gravitational wave
 
-![Gravitációs hullám](abrak/06-gravitacios-hullam.svg)
+![Gravitational wave](abrak/en/06-gravitacios-hullam.svg)
 
-Egy keringő pár nyírási hullámot kelt: a kvantumokat felváltva az egyik irányban nyújtja, a másikban lapítja (+ és × polarizáció). Az összenyomási („lélegző”) hullám nem terjedhet, mert az gyorsabb lenne a fénynél. A Vákuum II ezért dinamikusan összenyomhatatlan.
+An orbiting pair emits a shear wave: it alternately stretches the quanta in one direction and squeezes them in the other (+ and × polarizations). A compression ("breathing") wave cannot propagate, because it would be faster than light. Vacuum II is therefore dynamically incompressible.
 
-### 7. A tér termodinamikája
+### 7. Thermodynamics of space
 
-![A tér termodinamikája](abrak/07-termodinamika.svg)
+![Thermodynamics of space](abrak/en/07-termodinamika.svg)
 
-A kvantum a saját hőjét a növekedésére fordítja. Ez adiabatikus folyamat, amelyből az ℓ ∝ 1/T szabály levezethető:
+A quantum spends its own heat on growing. This is an adiabatic process from which the rule ℓ ∝ 1/T follows:
 
-$$dU=-P\,dV\;\Rightarrow\;T\cdot\ell=\text{állandó}$$
+$$dU=-P\,dV\;\Rightarrow\;T\cdot\ell=\text{const}$$
 
-### 8. Kozmikus tágulás
+### 8. Cosmic expansion
 
-![Kozmikus tágulás](abrak/08-tagulas.svg)
+![Cosmic expansion](abrak/en/08-tagulas.svg)
 
-A kvantumok száma nem változik, csak a méretük nő. Az anyag nem követi a növekedést, ezért az anyagban gazdag falakban lassabbak az órák, mint az üregekben. A mi óráinkkal ez gyorsuló tágulásnak látszik. Az univerzumnak így két kora van: a falakban mérve kb. 13–15, a tér átlagában kb. 17–19 milliárd év.
+The number of quanta does not change, only their size grows. Matter does not follow the growth, so clocks run slower in matter-rich walls than in voids. Measured with our clocks, this looks like accelerating expansion. The universe therefore has two ages: about 13–15 billion years in the walls and about 17–19 billion years averaged over space.
 
-### 9. Fekete lyuk
+### 9. Black hole
 
-![Fekete lyuk](abrak/09-fekete-lyuk.svg)
+![Black hole](abrak/en/09-fekete-lyuk.svg)
 
-A kvantumok hagymahéjszerűen a felszínre lapulnak. A vastagságuk a nullához tart, de sosem nulla. A fény kijut, de annyira megnyúlik, hogy a fekete lyuk sötétnek látszik. Ha a kvantumoknak van legkisebb mérete, összeolvadás után gravitációshullám-visszhangok jelennek meg 0,04–0,5 s késéssel (csillagtömegű fekete lyukaknál).
+The quanta flatten onto the surface like onion layers. Their thickness tends to zero but never reaches it. Light escapes but is stretched so much that the black hole looks dark. If the quanta have a minimum size, gravitational-wave echoes appear 0.04–0.5 s after a merger (for stellar-mass black holes).
 
-### 10. Anyag és antianyag
+### 10. Matter and antimatter
 
-![Anyag és antianyag](abrak/10-annihilacio.svg)
+![Matter and antimatter](abrak/en/10-annihilacio.svg)
 
-Az antianyag a tükörképi csavarodású csomó. Ha a kettő találkozik, kioldják egymást, és a tárolt deformációs energia (E = mc²) hullámként távozik. A töltés a csavarodások száma, ezért csak egész lehet.
+Antimatter is the mirror-twisted knot. When the two meet they untie each other, and the stored deformation energy (E = mc²) leaves as waves. Charge is the number of twists, so it can only be an integer.
 
-### 11. Távoli jövő
+### 11. Far future
 
-![Távoli jövő](abrak/11-tavoli-jovo.svg)
+![Far future](abrak/en/11-tavoli-jovo.svg)
 
-A kvantumok tovább nőnek, az anyag belül kicsi kvantumokból álló sziget marad. Egy rácson csak a kvantumméretnél hosszabb hullám terjedhet, ezért sorban elnémul a gamma-, röntgen-, látható és rádiósugárzás. A tér saját hősugárzása viszont mindig terjed. A fekete lyukak párolgása is leállhat, mielőtt elfogynának.
+The quanta keep growing, while matter remains an island of small quanta. Only waves longer than the quantum size can travel through a lattice, so gamma, X-ray, visible and radio radiation fall silent in turn. Space's own thermal radiation, however, always propagates. Black-hole evaporation may stop before the hole is gone.
 
-## Sötét anyag: két lehetséges magyarázat
+## Dark matter: two possible explanations
 
-A QSC két magyarázatot enged meg. A mérések dönthetnek közöttük, és az is lehet, hogy mindkettő igaz.
+QSC allows two explanations. Measurements can decide between them, and both might be true.
 
-**(A) Töltés nélküli elemi csomók.** A sötét anyag a kvantumtér legegyszerűbb, töltés nélküli csomóiból áll: a hidrogénnél is elemibb építőkövekből, amelyek töltés híján nem vehettek részt a hidrogén és a többi atom kialakulásában. Gravitálnak, mert összenyomják a teret, de a fénnyel nem hatnak kölcsön, és egymáson áthaladhatnak. Elég nehéznek (lassúnak) kell lenniük ahhoz, hogy a galaxisok kialakulhassanak. Ezek nem a közönséges anyag (protonok, elektronok) elmaradt darabjai: azok mennyiségét a könnyű elemek aránya és a háttérsugárzás kb. 5%-ra rögzíti, a sötét anyag pedig kb. 27%.
+**(A) Uncharged elementary knots.** Dark matter consists of the simplest uncharged knots of the quantum medium: building blocks more elementary than hydrogen, which, having no charge, could not take part in forming hydrogen and other atoms. They gravitate because they compress space, but they do not interact with light and can pass through each other. They must be heavy (slow) enough for galaxies to form. They are not leftover pieces of ordinary matter (protons, electrons): the amount of those is fixed at about 5% by the light-element abundances and the background radiation, while dark matter is about 27%.
 
-**(B) Kvantumméret-hatás.** Nincs külön sötét anyag: a galaxisok szélén, ahol az összenyomódás már nagyon gyenge, a kvantumok kozmikus növekedése összemérhetővé válik vele, és ez kívülről többletgravitációnak látszik. A galaxisok forgásában megfigyelt gyorsulási küszöb (a₀ ≈ 1,2·10⁻¹⁰ m/s²) szinte pontosan megegyezik a tágulásból képzett értékkel:
+**(B) Quantum-size effect.** There is no separate dark matter: at the edges of galaxies, where compression is very weak, the cosmic growth of the quanta becomes comparable to it, and from outside this looks like extra gravity. The acceleration threshold seen in galaxy rotation (a₀ ≈ 1.2·10⁻¹⁰ m/s²) almost exactly matches the value built from the expansion rate:
 
-$$\frac{c\,H_0}{2\pi}\approx1{,}1\cdot10^{-10}\ \text{m/s}^2$$
+$$\frac{c\,H_0}{2\pi}\approx1.1\cdot10^{-10}\ \text{m/s}^2$$
 
-A standard modellben ez véletlen; a QSC-ben természetes lenne, mert ugyanaz a közeg felel a tágulásért és a gravitációért.
+In the standard model this is a coincidence; in QSC it would be natural, because the same medium is responsible for expansion and for gravity.
 
-| | (A) csomók | (B) kvantumméret-hatás |
+| | (A) knots | (B) quantum-size effect |
 | --- | --- | --- |
-| Galaxisok forgása | működik | nagyon jól működik |
-| Lövedék-halmaz (a tömeg elválik a gáztól) | működik | nehezen magyarázható |
-| A háttérsugárzás csúcsai | működik | nehezen magyarázható |
-| Kell-e új anyag | igen | nem |
+| Galaxy rotation | works | works very well |
+| Bullet Cluster (mass separates from gas) | works | hard to explain |
+| Peaks of the background radiation | works | hard to explain |
+| New matter needed | yes | no |
 
-## Idővonal
+## Timeline
 
 ```mermaid
 timeline
-    title A világegyetem a QSC szerint
-    legkésőbb ~1 s : A térkvantumok megjelenése (ha ma ~4·10⁻²⁶ m-esek)
-    ~3 perc : Könnyű elemek keletkezése
-    ~380 ezer év : A háttérsugárzás felszabadul
-    13–15 milliárd év : Ma (a falakban mért kor)
-    ~410 milliárd év : A kvantumok elérik a proton méretét (legkorábban)
-    ~750 milliárd év : A látható fény elnémul (legkorábban)
+    title The universe according to QSC
+    at most ~1 s : Space quanta appear (if they are ~4·10⁻²⁶ m today)
+    ~3 minutes : Light elements form
+    ~380 thousand years : Background radiation is released
+    13–15 billion years : Today (age measured in the walls)
+    ~410 billion years : Quanta reach the size of a proton (earliest)
+    ~750 billion years : Visible light falls silent (earliest)
 ```
 
-## Jóslatok és mérések
+## Predictions and measurements
 
-| Mennyiség | QSC jóslata | Standard / mért | Viszony |
+| Quantity | QSC prediction | Standard / measured | Relation |
 | --- | --- | --- | --- |
-| Merkúr perihélium-elfordulása | 42,98″/évszázad | 42,98 ± 0,04″ | egyezik |
-| Fényelhajlás a Nap szélén | 1,751″ | 1,75″ | egyezik |
-| Shapiro-késés (γ) | 1 | 1 ± 2·10⁻⁵ | egyezik |
-| Geodetikus precesszió (Gravity Probe B) | 6606 mas/év | 6602 ± 18 | egyezik |
-| Frame dragging (Gravity Probe B) | ~39 mas/év | 37,2 ± 7,2 | egyezik, feltétellel |
-| Gravitációs hullám sebessége | c | c (10⁻¹⁵) | egyezik, feltétellel |
-| Gravitációs hullám polarizációja | csak + és × | csak + és × | egyezik, feltétellel |
-| Háttérsugárzás hűlése | T ∝ (1+z) | T ∝ (1+z) | egyezik |
-| Az univerzum kora (falakban) | 13–15 milliárd év | 13,8 milliárd év | egyezik |
-| Az univerzum kora (tér átlaga) | 17–19 milliárd év | egyetlen kor | új jóslat |
-| Sötét energia | 0% | 69% | eltér |
-| Óraütem-különbség falak és üregek között | ~35% | ~10⁻⁵ | új jóslat |
-| Térkvantum mérete ma | 1,6·10⁻³⁵ – 4·10⁻²⁶ m | folytonos tér | új jóslat |
-| Fekete lyuk horizontja | nincs átlépés, az információ megmarad | átlépés | elvi eltérés |
-| Gravitációshullám-visszhang | 0,04–0,5 s | nincs megerősített | tesztelhető |
+| Mercury perihelion advance | 42.98″/century | 42.98 ± 0.04″ | agrees |
+| Light deflection at the Sun's limb | 1.751″ | 1.75″ | agrees |
+| Shapiro delay (γ) | 1 | 1 ± 2·10⁻⁵ | agrees |
+| Geodetic precession (Gravity Probe B) | 6606 mas/yr | 6602 ± 18 | agrees |
+| Frame dragging (Gravity Probe B) | ~39 mas/yr | 37.2 ± 7.2 | agrees, with a condition |
+| Speed of gravitational waves | c | c (10⁻¹⁵) | agrees, with a condition |
+| Gravitational-wave polarization | only + and × | only + and × | agrees, with a condition |
+| Cooling of the background radiation | T ∝ (1+z) | T ∝ (1+z) | agrees |
+| Age of the universe (walls) | 13–15 billion years | 13.8 billion years | agrees |
+| Age of the universe (space average) | 17–19 billion years | a single age | new prediction |
+| Dark energy | 0% | 69% | differs |
+| Clock-rate difference between walls and voids | ~35% | ~10⁻⁵ | new prediction |
+| Size of a space quantum today | 1.6·10⁻³⁵ – 4·10⁻²⁶ m | continuous space | new prediction |
+| Black-hole horizon | no crossing, information preserved | crossing | difference in principle |
+| Gravitational-wave echoes | 0.04–0.5 s | none confirmed | testable |
 
-A mért értékek egy részét forrásból még ellenőrizni kell; lásd a [`docs/szamitasok.md`](docs/szamitasok.md) végét.
+Some measured values still need to be checked against sources; see the end of [`docs/en/calculations.md`](docs/en/calculations.md).
 
-## Tesztelhető jóslatok
+## Testable predictions
 
-1. **A proton örökké stabil**, mert csomó, amit csak az antiproton oldhat ki. A nagy egyesített elméletek protonbomlást jósolnak.
-2. **Az antianyag pontosan ugyanúgy esik**, mint az anyag (CERN ALPHA-g).
-3. **A Hubble-állandó a látóirány környezetétől függ**: ahol a fény több üregen halad át, gyorsabbnak tűnik a tágulás.
-4. **Gravitációshullám-visszhangok** fekete lyukak összeolvadása után, ha a kvantumoknak van legkisebb mérete (LIGO–Virgo–KAGRA nyílt adatok).
-5. **Nincs ősi gravitációshullám-háttér** a kvantumok megjelenése előtti korból.
-6. **Rácsszerkezet extrém energián**: a legnagyobb energiájú gamma-fotonok kissé késhetnek (LHAASO, CTA).
-7. **A frame dragging aránya** eltérhet a GR-től, ha a nyírási és az összenyomási csatolás független (LARES-2).
-8. **A sötét anyag részecskéi** (A változat) csak a stabil csomótípusoknak megfelelő tömegűek lehetnek (XENONnT, LZ).
-9. **A galaxisok gyorsulási küszöbe** (B változat) a tágulási ütemhez kötött: a₀ ≈ cH₀/2π, és ha H₀ korszakonként más volt, a távoli galaxisokban más a küszöb is.
+1. **The proton is absolutely stable**, because it is a knot that only an antiproton can untie. Grand unified theories predict proton decay.
+2. **Antimatter falls exactly like matter** (CERN ALPHA-g).
+3. **The Hubble constant depends on the environment along the line of sight**: where light crosses more voids, expansion appears faster.
+4. **Gravitational-wave echoes** after black-hole mergers, if the quanta have a minimum size (open LIGO–Virgo–KAGRA data).
+5. **No primordial gravitational-wave background** from before the quanta appeared.
+6. **Lattice structure at extreme energies**: the highest-energy gamma photons may arrive slightly late (LHAASO, CTA).
+7. **The frame-dragging ratio** may differ from GR if the shear and compression couplings are independent (LARES-2).
+8. **Dark-matter particles** (option A) can only have masses corresponding to stable knot types (XENONnT, LZ).
+9. **The acceleration threshold of galaxies** (option B) is tied to the expansion rate: a₀ ≈ cH₀/2π, so galaxies in earlier epochs should show a different threshold.
 
-## Nyitott kérdések
+## Open questions
 
-- Mi hozza létre az összenyomódás 1/r-es lecsengését? A közönséges rugalmas kiszorítás ezt nem adja meg; egy, a tömeggel arányos állandósult energiacsere igen.
-- Levezethető-e a falak és üregek közötti kb. 35%-os óraütem-különbség?
-- Milyen csomótípusok stabilak, és megfelelnek-e a mért részecskecsaládoknak?
-- Levezethető-e a sötét és a közönséges anyag 5,4-es aránya a csomók keletkezéséből, illetve az a₀ ≈ cH₀/2π gyorsulási küszöb a kvantumok növekedéséből?
+- What produces the 1/r fall-off of the compression? Ordinary elastic displacement does not; a steady energy exchange proportional to mass does.
+- Can the ~35% clock-rate difference between walls and voids be derived?
+- Which knot types are stable, and do they match the measured particle families?
+- Can the dark-to-ordinary matter ratio of 5.4 be derived from knot formation, or the threshold a₀ ≈ cH₀/2π from the growth of the quanta?
 
-## Reprodukálás
+## Reproducing the results
 
 ```bash
 pip install mpmath numpy scipy pandas
-python scripts/gravitacio.py          # Merkúr-perihélium és fényelhajlás
-python scripts/szupernova.py <út>     # Pantheon+ illesztések (lásd scripts/README.md)
-python scripts/abrak.py               # az ábrák újragenerálása
-python scripts/abrak_en.py            # az ábrák angol változata
+python scripts/gravitacio.py          # Mercury perihelion and light deflection
+python scripts/szupernova.py <path>   # Pantheon+ fits (see scripts/README.md)
+python scripts/abrak.py               # regenerate the figures
+python scripts/abrak_en.py            # English versions of the figures
 ```
 
-## Közreműködés
+## Contributing
 
-A sejtés célja nem a szerző igazolása, hanem az, hogy kiderüljön: igaz-e. Bárki szabadon továbbviheti, kiszámolhatja, és megcáfolhatja. Különösen hasznos lenne:
+The aim of the conjecture is not to prove its author right but to find out whether it is true. Anyone may freely take it further, calculate it or refute it. Especially welcome:
 
-- a jóslatok összevetése valódi adatokkal (visszhangkeresés, a Hubble-állandó környezetfüggése);
-- az 1/r-es összenyomódás és a csomótípusok matematikai kidolgozása;
-- hibák jelzése a számításokban.
+- comparing the predictions with real data (echo searches, environment dependence of the Hubble constant);
+- working out the 1/r compression and the knot types mathematically;
+- reporting errors in the calculations.
 
-Észrevételeket, cáfolatokat és javításokat issue-ként vagy pull requestként lehet beküldeni.
+Comments, refutations and corrections are welcome as issues or pull requests.
 
-## Hivatkozás és licenc
+## Citation and licence
 
-A szöveg és az ábrák [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licenc alatt használhatók, a kód MIT licenc alatt. Hivatkozáshoz lásd a [`CITATION.cff`](CITATION.cff) fájlt.
+Text and figures are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the code under MIT. For citation see [`CITATION.cff`](CITATION.cff).

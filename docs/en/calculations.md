@@ -2,7 +2,7 @@
 
 [Magyar változat](../szamitasok.md)
 
-This file contains the calculations behind the statements in the [README](../../README.en.md). The numerical results can be reproduced with the programs in [`scripts/`](../../scripts/).
+This file contains the calculations behind the statements in the [README](../../README.md). The numerical results can be reproduced with the programs in [`scripts/`](../../scripts/).
 
 ## 1. Gravity
 

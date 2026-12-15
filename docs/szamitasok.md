@@ -2,7 +2,7 @@
 
 [English version](en/calculations.md)
 
-Ez a fájl a [README](../README.md) állításai mögötti számításokat tartalmazza. A numerikus eredmények a [`scripts/`](../scripts/) mappa programjaival reprodukálhatók.
+Ez a fájl a [README](../README.hu.md) állításai mögötti számításokat tartalmazza. A numerikus eredmények a [`scripts/`](../scripts/) mappa programjaival reprodukálhatók.
 
 ## 1. Gravitáció
 
