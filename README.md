@@ -193,19 +193,76 @@ timeline
 
 ## Open questions
 
-The most important ones the conjecture cannot answer yet:
+The conjecture has no answer to these yet. Most of them can be thought about without formulas, so every idea is of interest.
 
-- **Why does the gravitational wave have the wrong shape?** The measured wave alternately stretches and squeezes space; the QSC wave would shake it sideways. Perhaps the quanta's own change of shape has to be described as a separate wave. This is the most urgent task.
-- **Why does the graininess of space not slow light?** On a simple, regular lattice high-energy light should arrive late, but distant gamma-ray bursts show nothing of the kind. The quanta must pass the wave on almost perfectly. Why they do still has to be explained.
-- **Why do the quanta shrink around a mass in exactly this way?** For now the rule was chosen so that it gives Einstein's results. The goal is for it to follow from the properties of the medium.
-- **Why does light come in portions?** There is a promising link, but the step from single quanta to the whole wave is missing.
-- **Why does everything fall the same way?** It has to be shown that every knot feels gravity in the same proportion as it resists acceleration.
-- **What stops infalling matter at the surface of a black hole?**
-- **How do charges act?** The description of light works only in empty space so far.
-- **Do the quanta really cause the difference between clocks in walls and voids?**
-- **Where does the energy go that light gives up during expansion?**
+### The most urgent ones
 
-The full technical list: [Technical open questions](docs/en/details.md#technical-open-questions).
+**1. Why does a gravitational wave stretch and squeeze space instead of shaking it sideways?**\
+LIGO measures space being stretched and squeezed in turn. In the present medium of QSC, however, the wave would run like one on a flicked rope. Something is still missing from the properties of the quanta, perhaps their own change of shape.
+
+**2. If space is grainy, why does the highest-energy light not arrive late?**\
+On a coarse mosaic very short waves would be distorted and fall behind. Yet measurements of distant gamma-ray bursts have found no such delay, so the quanta must pass light on almost perfectly. Why they do is a mystery.
+
+**3. Why is space around a planet compressed in exactly the right way?**\
+QSC reproduces Einstein's results, but only because the rule of compression was chosen that way. The real success would be if this rule followed from the medium itself.
+
+**4. How can space be both compressible and incompressible?**\
+In the conjecture gravity is compression itself, so space can be compressed. But we see no compression waves in it, nothing like sound, as if it could not be. The two have to be reconciled.
+
+### About light and matter
+
+**5. If light is a wave, why does it arrive in portions?**\
+By assumption the quanta can only rotate in tiny, fixed steps. What we do not yet understand is how the tiny steps of many quanta add up to a single photon, and why it is always absorbed in one place.
+
+**6. Why does everything fall the same way, from a feather to a planet?**\
+In a vacuum a feather and a hammer land together. If all matter is a knot of space, this seems natural. But it has to be shown that every knot is "heavy" in the same proportion as it is "lazy", that is, as it resists acceleration.
+
+**7. Which knots can last, and are they the known particles?**\
+If the proton, the electron and the other particles are different knots of space, then the kinds of knots should in principle give the list of particles.
+
+**8. How does a charged knot create an electric field?**\
+In empty space the basic laws of electromagnetism already follow from the rotation of the quanta. What has not been worked out is how a charged knot acts on the quanta around it, and how they move it in turn. It should also be understood why charge only comes in whole units.
+
+**9. Why are light and gravitational waves equally fast?**\
+In 2017 the light and the gravitational wave of a neutron-star collision arrived almost together after a journey of 130 million years. In QSC these are two different motions, rotating and sliding. For now it is only assumed that they are equally fast, and that they bend equally near a large mass.
+
+**10. Can a lone magnetic pole exist?**\
+Break a magnet in two and you get two smaller magnets, each with a north and a south pole. Nobody has ever seen a lone pole. The question is whether the rotation of the quanta would allow one.
+
+### About the universe
+
+**11. Do the quanta really make clocks run slower around galaxies than in empty regions?**\
+The explanation without dark energy depends on this. For now it is taken from an existing model (Timescape), not derived from QSC.
+
+**12. If the quanta grow, why do the constants of nature not change?**\
+Measurements show no noticeable change in the laws of atoms and gravity over billions of years. Something must keep the growth of space from "rewriting" them. Perhaps matter always measures itself against the local quanta.
+
+**13. Where does the energy go that light loses during expansion?**\
+According to QSC light does work on the growing quanta. The other side of the "bill", how the medium takes up this energy, is still missing.
+
+**14. Why does the enormous energy of empty space not affect the expansion?**\
+In the QSC picture it is understandable why it does not attract: it is the same everywhere, so it compresses nothing. But we do not yet know why it neither speeds up nor slows down the expansion of the universe.
+
+**15. Why is there just five times as much dark matter as ordinary matter?**\
+If dark matter is also a knot of space, this ratio should follow from how the knots formed. If there is no separate dark matter, then the odd rotation of galaxies has to follow from the growth of the quanta.
+
+### About the extremes
+
+**16. What stops matter falling into a black hole at the boundary, and does it stay stable?**\
+In Einstein's theory an infalling body would cross the boundary. In QSC it does not, but something is needed to stop it.
+
+**17. Does such a black hole "without a boundary" radiate?**\
+Stephen Hawking showed that black holes radiate very faintly and slowly disappear. His calculation is built on the boundary, the event horizon. Without a boundary it has to be done again.
+
+**18. Were gravitational waves born when the quanta appeared?**\
+If so, their trace may still be there in the afterglow of the Big Bang. Inflation, today's most popular model of the beginning, also predicts such a trace, so we would need to know how the two differ.
+
+### The big question
+
+**19. Can QSC explain the strangeness of the quantum world?**\
+For example, that a particle can be "in two places at once", or that two particles are linked even at a distance. Measurements show that this link is stronger than any ordinary influence spreading from place to place would allow. There is no idea for this yet, although it decides whether the conjecture can unite the two great theories.
+
+The same questions in technical terms, with the same numbering: [Technical open questions](docs/en/details.md#technical-open-questions).
 
 ## About the author
 

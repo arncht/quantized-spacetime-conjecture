@@ -193,19 +193,76 @@ timeline
 
 ## Nyitott kérdések
 
-A legfontosabbak, amelyekre a sejtésnek még nincs válasza:
+Ezekre a sejtésnek még nincs válasza. A legtöbbön képletek nélkül is lehet gondolkodni, ezért minden ötlet érdekes.
 
-- **Miért rossz a gravitációs hullám alakja?** A mért hullám felváltva nyújtja és lapítja a teret, a QSC hulláma oldalirányban rázná. Lehet, hogy a kvantumok saját alakváltozását is önálló hullámként kell leírni. Ez a legsürgetőbb feladat.
-- **Miért nem lassítja a tér szemcséssége a fényt?** Egy egyszerű, szabályos rácson a nagy energiájú fénynek késnie kellene, de a távoli gammakitörésekben nem látunk ilyet. A kvantumoknak szinte tökéletesen kell továbbadniuk a hullámot. Hogy miért, azt még meg kell magyarázni.
-- **Miért éppen úgy zsugorodnak a kvantumok egy tömeg körül, ahogy?** A szabályt most úgy választottuk meg, hogy Einstein eredményeit adja. A cél az, hogy a közeg tulajdonságaiból következzen.
-- **Miért adagokban jön a fény?** Egy biztató kapcsolat már van, de hiányzik a lépés az egyes kvantumoktól az egész hullámig.
-- **Miért esik minden egyformán?** Meg kell mutatni, hogy minden csomó ugyanolyan arányban érzi a gravitációt, mint amennyire a gyorsításnak ellenáll.
-- **Mi állítja meg a beeső anyagot a fekete lyuk felszínén?**
-- **Hogyan hatnak a töltések?** A fény leírása egyelőre csak üres térben működik.
-- **Tényleg a kvantumok okozzák a falak és az üregek óráinak eltérését?**
-- **Hova kerül az energia, amelyet a fény a tágulás közben lead?**
+### A legsürgetőbbek
 
-A teljes, szakmai lista: [Szakmai nyitott kérdések](docs/reszletek.md#szakmai-nyitott-kérdések).
+**1. Miért nyújtja és lapítja a teret a gravitációs hullám, ahelyett hogy oldalra rázná?**\
+A LIGO a tér váltakozó nyúlását és lapulását méri. A QSC mostani közegében viszont olyan hullám futna, mint egy megrántott kötélen. Valami még hiányzik a kvantumok tulajdonságai közül, talán a saját alakváltozásuk.
+
+**2. Ha a tér szemcsés, miért nem késik a legnagyobb energiájú fény?**\
+Egy durva mozaikon a nagyon rövid hullámok torzulnának és lemaradnának. A távoli gammakitörések fényében a mérések mégsem találtak ilyen késést, a kvantumoknak tehát szinte tökéletesen kell továbbadniuk a fényt. Hogy miért, az rejtély.
+
+**3. Miért éppen úgy nyomódik össze a tér egy bolygó körül, ahogy kell?**\
+A QSC Einstein eredményeit adja vissza, de csak azért, mert az összenyomódás szabályát így választottuk meg. Az igazi siker az lenne, ha ez a szabály magából a közegből következne.
+
+**4. Hogyan lehet a tér egyszerre összenyomható és összenyomhatatlan?**\
+A sejtésben a gravitáció maga az összenyomódás, tehát a tér összenyomható. A hanghoz hasonló, összenyomódó hullámokat viszont nem látunk benne, mintha mégsem lenne az. A kettőt össze kell egyeztetni.
+
+### A fényről és az anyagról
+
+**5. Ha a fény hullám, miért érkezik mégis adagokban?**\
+A feltevés szerint a kvantumok csak apró, meghatározott lépésekben tudnak elfordulni. Azt viszont még nem értjük, hogyan áll össze sok kvantum apró lépéséből egyetlen foton, és miért nyelődik el mindig egy helyen.
+
+**6. Miért esik minden ugyanúgy, a tolltól a bolygóig?**\
+Légüres térben a toll és a kalapács együtt ér földet. Ha minden anyag a tér csomója, ez természetesnek tűnik. Meg kell viszont mutatni, hogy minden csomó ugyanolyan arányban „nehéz”, mint amennyire „lusta”, vagyis amennyire a gyorsításnak ellenáll.
+
+**7. Milyen csomók lehetnek tartósak, és ezek-e az ismert részecskék?**\
+Ha a proton, az elektron és a többi részecske a tér különböző csomója, akkor a csomók fajtáiból elvileg ki kellene jönnie a részecskék listájának.
+
+**8. Hogyan kelt egy töltött csomó elektromos teret?**\
+Üres térben a kvantumok forgásából már kijönnek az elektromágnesesség alaptörvényei. Az viszont még nincs kidolgozva, hogyan hat egy töltött csomó a környező kvantumokra, és hogyan mozgatják azok őt. Azt is meg kellene érteni, miért csak egész adagokban van töltés.
+
+**9. Miért ugyanolyan gyors a fény és a gravitációs hullám?**\
+2017-ben egy neutroncsillag-ütközés fénye és gravitációs hulláma 130 millió év út után szinte egyszerre ért ide. A QSC-ben ez két különböző mozgás, elfordulás és elcsúszás. Ma csak feltesszük, hogy egyforma gyorsak, és hogy egy nagy tömeg mellett is egyformán hajolnak el.
+
+**10. Létezhet-e magányos mágneses pólus?**\
+Ha egy mágnest kettétörünk, két kisebb mágnest kapunk, mindkettőt északi és déli pólussal. Magányos pólust még senki nem látott. Kérdés, hogy a kvantumok forgása megengedné-e.
+
+### A világegyetemről
+
+**11. Tényleg a kvantumok okozzák, hogy a galaxisok vidékén lassabban jár az óra, mint az üres térségekben?**\
+A sötét energia nélküli magyarázat ezen múlik. Ma ezt egy meglévő modellből (Timescape) vesszük át, nem a QSC-ből vezetjük le.
+
+**12. Ha a kvantumok nőnek, miért nem változnak a természeti állandók?**\
+A mérések szerint az atomok és a gravitáció törvényei évmilliárdok alatt sem változtak észrevehetően. Valaminek meg kell akadályoznia, hogy a tér növekedése „átírja” őket. Lehet, hogy az anyag mindig a helyi kvantumokhoz méri magát.
+
+**13. Hova kerül az energia, amelyet a fény a tágulás közben elveszít?**\
+A QSC szerint a fény munkát végez a növekvő kvantumokon. A „számla” másik oldala, vagyis hogy a közeg hogyan veszi fel ezt az energiát, még hiányzik.
+
+**14. Miért nem hat az üres tér óriási energiája a tágulásra?**\
+A QSC képében érthető, miért nem vonz: mindenhol egyforma, ezért semmit nem nyom össze. Azt viszont még nem tudjuk, miért nem gyorsítja vagy lassítja a világegyetem tágulását.
+
+**15. Miért éppen ötször annyi a sötét anyag, mint a közönséges?**\
+Ha a sötét anyag is a tér csomója, akkor a csomók keletkezéséből ki kellene jönnie ennek az aránynak. Ha viszont nincs külön sötét anyag, akkor a galaxisok furcsa forgásának kell kijönnie a kvantumok növekedéséből.
+
+### A szélsőségekről
+
+**16. Mi állítja meg a fekete lyukba zuhanó anyagot a határon, és stabil marad-e így?**\
+Einstein elmélete szerint a beeső test átlépne a határon. A QSC szerint nem, de ehhez kell valami, ami megállítja.
+
+**17. Sugároz-e egy ilyen „határ nélküli” fekete lyuk?**\
+Stephen Hawking kimutatta, hogy a fekete lyukak nagyon halványan sugároznak, és lassan elfogynak. A számítása a határra, az eseményhorizontra épül. Ha nincs határ, újra kell számolni.
+
+**18. Születtek-e gravitációs hullámok, amikor a kvantumok megjelentek?**\
+Ha igen, a nyomuk ma is ott lehet az ősrobbanás utófényében. Az infláció, a mai legnépszerűbb kezdetmodell is ilyen nyomot jósol, ezért tudni kellene, miben különbözne a kettő.
+
+### A nagy kérdés
+
+**19. Meg tudja-e magyarázni a QSC a kvantumvilág furcsaságait?**\
+Ilyen például, hogy egy részecske „két helyen egyszerre” lehet, vagy hogy két részecske távolról is összefügg. A mérések szerint ez az összefüggés erősebb annál, amit egy helyről helyre terjedő, hétköznapi hatás megengedne. Ehhez ma még nincs ötlet, pedig ezen múlik, hogy a sejtés egyesítheti-e a két nagy elméletet.
+
+Ugyanezek a kérdések szakmai megfogalmazásban, ugyanezzel a számozással: [Szakmai nyitott kérdések](docs/reszletek.md#szakmai-nyitott-kérdések).
 
 ## A szerzőről
 

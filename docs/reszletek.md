@@ -98,28 +98,74 @@ A mért értékek egy részét forrásból még ellenőrizni kell; lásd a [`sza
 
 ## Szakmai nyitott kérdések
 
-- **Miért nem lassítja a tér szemcséssége a fényt?** A protonok kora miatt a kvantumok ma legalább ~10⁻²³ m-esek. Egy egyszerű, szabályos rácson ekkora kvantumok mellett a nagy energiájú fény mérhetően késne, de a gammakitörésekben nem látszik ilyen késés. A hullámnak tehát szinte torzítás nélkül kell átjutnia egyik kvantumról a másikra, és ezt a kvantumok kölcsönhatásából kell levezetni. Ha nem sikerül, az ℓ ∝ 1/T szabályt, a legkisebb méretet vagy az A10-et kell módosítani. Részletek: [számítások, 5.3](szamitasok.md#53-kvantumméret-a-múltban-az-alsó-korlát).
-- **Hogyan lesz a gravitációs hullám spin-2?** A közegnek most elmozdulása és elfordulása van, mindkettő vektor, ezért a hullámai legfeljebb spin-1 jellegűek. A mért polarizációhoz valószínűleg egy további, tenzor jellegű szabadsági fok kell (például a kvantumok saját alakja, lásd A2), saját mozgásegyenlettel. Ez a sejtés legsürgetőbb hiánya.
-- Milyen mozgásegyenletből következik az u = 1 − 2GM/(c²r) szabály és vele a Schwarzschild-metrika? Most mindkettő feltevés.
-- Hogyan lehet a közeg egyszerre összenyomható (a gravitáció összenyomódás) és dinamikusan összenyomhatatlan (nincs összenyomási hullám)?
-- Hogyan hatnak a csomók az elektromágneses térre (Gauss-törvény, töltött anyag mozgása)?
-- Mi akadályozza meg a horizont átlépését, és stabil-e az így kapott objektum?
-- Levezethető-e a Timescape-modell a kvantumok viselkedéséből?
-- Miért egyforma a fény és a gravitációs hullám sebessége, és miért hajolnak el egyformán egy tömeg mellett?
-- Hogyan kapcsolódnak egymáshoz a kvantumok, és van-e ebből bármilyen mérhető eltérés a fénynél vagy a gravitációs hullámnál?
-- Hova kerül a közegben az az energia, amelyet a fény a tágulás közben lead?
-- Megenged-e a kvantumok forgása mágneses monopólust?
-- Miért nem hat az egyenletes vákuumenergia a kvantumok növekedésére?
-- Miért esik egyformán minden csomó, vagyis miért egyezik a tehetetlen és a súlyos tömegük?
-- Sugároz-e a horizont nélküli fekete lyuk, és ha igen, milyen ütemben?
-- Keletkezhetett-e gravitációshullám-háttér a kvantumok megjelenésekor?
-- Mi hozza létre az összenyomódás 1/r-es lecsengését? A közönséges rugalmas kiszorítás ezt nem adja meg; egy, a tömeggel arányos állandósult energiacsere első rendben igen, de a legegyszerűbb alakja a Merkúrra csak 21,5″/évszázadot ad a mért 43″ helyett.
-- Levezethető-e a falak és üregek közötti kb. 35%-os óraütem-különbség?
-- Miért stabilak a természeti állandók? A kvantumok nőnek, az anyag nem (A9), mégis a finomszerkezeti állandó a kvazárok és az Oklo-reaktor alapján legalább milliomodnyi pontossággal, G pedig évi kb. 10⁻¹²-nél kisebb eltéréssel állandó. Erre magyarázat kell, például hogy az anyag mindig a helyi kvantumokhoz méri magát.
-- Milyen csomótípusok stabilak, és megfelelnek-e a mért részecskecsaládoknak?
-- Hogyan lesz a térkvantumok ħ egységű forgásából az egész fényhullám adagossága (E = hf) és az egyes fotonok viselkedése?
-- Miért éppen ħ a térkvantumok forgásegysége, és miért ugyanaz minden részecskére? Levezethető-e a töltés kvantáltsága a csomók topológiájából?
-- Levezethető-e a sötét és a közönséges anyag 5,4-es aránya a csomók keletkezéséből, illetve az a₀ ≈ cH₀/2π gyorsulási küszöb a kvantumok növekedéséből?
+A README [nyitott kérdéseinek](../README.hu.md#nyitott-kérdések) szakmai párja, azonos számozással.
+
+### A legsürgetőbbek
+
+**1. Miért nyújtja és lapítja a teret a gravitációs hullám, ahelyett hogy oldalra rázná?**\
+A közegnek most elmozdulása és elfordulása van, mindkettő vektor, ezért a hullámai legfeljebb spin-1 jellegűek. A mért spin-2 polarizációhoz valószínűleg egy további, tenzor jellegű szabadsági fok kell (például a kvantumok saját alakja, A2), saját mozgásegyenlettel. [Számítások, 9.2](szamitasok.md#92-két-keresztirányú-hullám)
+
+**2. Ha a tér szemcsés, miért nem késik a legnagyobb energiájú fény?**\
+Hogyan csatolódnak egymáshoz a kvantumok, és miért teljesül négyzetes késésnél η ≲ 10⁻⁹, ha ℓ₀ ≥ ~10⁻²³ m? Van-e szimmetria, amely kioltja a négyzetes tagot? Ha nincs, az ℓ ∝ 1/T szabályt (A6), a legkisebb méretet vagy az A10-et kell módosítani. [Számítások, 2.](szamitasok.md#2-fény) és [5.3](szamitasok.md#53-kvantumméret-a-múltban-az-alsó-korlát)
+
+**3. Miért éppen úgy nyomódik össze a tér egy bolygó körül, ahogy kell?**\
+Milyen mozgásegyenletből következik az u = 1 − 2GM/(c²r) szabály és vele a Schwarzschild-metrika? Mi hozza létre az 1/r-es lecsengést? A közönséges rugalmas kiszorítás nem adja meg; egy, a tömeggel arányos állandósult energiacsere első rendben igen, de a legegyszerűbb alakja a Merkúrra csak 21,5″/évszázadot ad a mért 43″ helyett. [Számítások, 1.3](szamitasok.md#13-honnan-jön-az-1r)
+
+**4. Hogyan lehet a tér egyszerre összenyomható és összenyomhatatlan?**\
+Statikusan a közeg összenyomódik (A3, A4), dinamikusan viszont összenyomhatatlannak tesszük fel (ν → 1/2). Ekkor c_L → ∞, és a nyomás azonnal terjed, ami a relativitással is ütközhet. [Számítások, 3.](szamitasok.md#3-gravitációs-hullámok-és-forgás)
+
+### A fényről és az anyagról
+
+**5. Ha a fény hullám, miért érkezik mégis adagokban?**\
+Hogyan lesz a térkvantumok ħ egységű perdületéből (A13) az egész hullám E = hf adagossága és az egyfotonos statisztika? Miért éppen ħ az egység, és miért ugyanaz minden részecskére? [Számítások, 9.6](szamitasok.md#96-a13-és-az-e--hf-feltételes-kapcsolat)
+
+**6. Miért esik minden ugyanúgy, a tolltól a bolygóig?**\
+Miért egyezik minden csomó tehetetlen és súlyos tömege (ekvivalencia-elv)? A közös közegből ez önmagában nem következik, a csatolás egyformaságát le kell vezetni.
+
+**7. Milyen csomók lehetnek tartósak, és ezek-e az ismert részecskék?**\
+Milyen csomótípusok stabilak a közeg mozgásegyenletei szerint, és megfelelnek-e a mért részecskecsaládoknak, tömegeknek és töltéseknek?
+
+**8. Hogyan kelt egy töltött csomó elektromos teret?**\
+Hogyan csatolódnak a csomók a **φ** mezőhöz (Gauss-törvény, a töltött anyag mozgása)? Mi felel meg a Φ skalárpotenciálnak? Levezethető-e a töltés kvantáltsága a csomók topológiájából? [Számítások, 9.3–9.4](szamitasok.md#94-a-maxwell-egyenletek)
+
+**9. Miért ugyanolyan gyors a fény és a gravitációs hullám?**\
+Miből következik a ρ = μ/c² és a ρj = γ/c² összefüggés (A12)? Miért terjed mindkét hullám ugyanabban a metrikában, vagyis miért egyforma az elhajlásuk és a Shapiro-késésük? [Számítások, 9.5](szamitasok.md#95-a12-egyforma-sebesség)
+
+**10. Létezhet-e magányos mágneses pólus?**\
+Ad-e a kvantumok elfordulása olyan kompakt U(1) elméletet, amelyben van véges energiájú monopólus? Pusztán a 360°-os periodicitásból ez nem következik. [Számítások, 9.7](szamitasok.md#97-következmények)
+
+### A világegyetemről
+
+**11. Tényleg a kvantumok okozzák, hogy a galaxisok vidékén lassabban jár az óra, mint az üres térségekben?**\
+Levezethető-e a közeg viselkedéséből a Timescape-modell, és benne a falak és üregek közötti kb. 35%-os óraütem-különbség? [Számítások, 5.1–5.2](szamitasok.md#5-kozmológia)
+
+**12. Ha a kvantumok nőnek, miért nem változnak a természeti állandók?**\
+A kvantumok nőnek, az anyag nem (A9), mégis a finomszerkezeti állandó a kvazárok és az Oklo-reaktor alapján legalább milliomodnyi pontossággal, G pedig évi kb. 10⁻¹²-nél kisebb eltéréssel állandó. Milyen mechanizmus biztosítja ezt?
+
+**13. Hova kerül az energia, amelyet a fény a tágulás közben elveszít?**\
+Melyik energiatag nő dU = +P_fény·dV-vel? A kvantumok saját hője nem lehet, mert A6 szerint az is csökken. A rugalmas vagy mozgási energiához a tágulás mozgásegyenlete kell. [Számítások, 4.](szamitasok.md#4-termodinamika)
+
+**14. Miért nem hat az üres tér óriási energiája a tágulásra?**\
+Miért nem hat az egyenletes vákuumenergia a kvantumok növekedésére? Ehhez is a tágulás mozgásegyenlete hiányzik. [Számítások, 10.](szamitasok.md#10-vákuumenergia)
+
+**15. Miért éppen ötször annyi a sötét anyag, mint a közönséges?**\
+Levezethető-e az 5,4-es arány a csomók keletkezéséből, illetve az a₀ ≈ cH₀/2π gyorsulási küszöb a kvantumok növekedéséből? [Számítások, 8.](szamitasok.md#8-sötét-anyag)
+
+### A szélsőségekről
+
+**16. Mi állítja meg a fekete lyukba zuhanó anyagot a határon, és stabil marad-e így?**\
+Milyen dinamika zárja le a Schwarzschild-metrikát egy r₀ > r_s felszínnél, stabil-e az így kapott objektum, és mennyire veri vissza a hullámokat? [Számítások, 6.](szamitasok.md#6-fekete-lyukak)
+
+**17. Sugároz-e egy ilyen „határ nélküli” fekete lyuk?**\
+Van-e Hawking-szerű sugárzás horizont nélkül, és ha igen, milyen hőmérsékleten és ütemben? [Számítások, 7.](szamitasok.md#7-távoli-jövő)
+
+**18. Születtek-e gravitációs hullámok, amikor a kvantumok megjelentek?**\
+Keletkezett-e gravitációshullám-háttér a kvantumok megjelenésekor, milyen spektrummal, és megkülönböztethető-e az inflációs B-módusoktól?
+
+### A nagy kérdés
+
+**19. Meg tudja-e magyarázni a QSC a kvantumvilág furcsaságait?**\
+Hogyan adódik a közegből a szuperpozíció, a mérés és az összefonódás? A Bell-tétel szerint egy tisztán lokális, klasszikus közeg a szokásos feltevések mellett nem adhatja vissza a Bell-egyenlőtlenségek mért sértését, tehát ehhez új elem kell.
 
 ## Reprodukálás
 

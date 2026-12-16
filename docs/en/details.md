@@ -98,28 +98,74 @@ Some measured values still need to be checked against sources; see the end of [`
 
 ## Technical open questions
 
-- **Why does the graininess of space not slow light?** Because of the age of protons, the quanta are at least ~10⁻²³ m today. On a simple regular lattice with quanta of this size, high-energy light would be measurably late, but gamma-ray bursts show no such delay. The wave must therefore pass from one quantum to the next almost without distortion, and this has to be derived from the interaction of the quanta. If that fails, the rule ℓ ∝ 1/T, the minimum size or A10 has to change. Details: [calculations, 5.3](calculations.md#53-quantum-size-in-the-past-the-lower-bound).
-- **How do gravitational waves become spin 2?** The medium currently has displacement and rotation, both vectors, so its waves are at most spin 1 in character. The measured polarization probably needs a further, tensor-like degree of freedom (for example the quanta's own shape, see A2) with its own equation of motion. This is the most pressing gap in the conjecture.
-- From which equation of motion does the rule u = 1 − 2GM/(c²r), and with it the Schwarzschild metric, follow? Both are currently assumptions.
-- How can the medium be both compressible (gravity is compression) and dynamically incompressible (no compression wave)?
-- How do the knots act on the electromagnetic field (Gauss's law, motion of charged matter)?
-- What prevents the horizon from being crossed, and is the resulting object stable?
-- Can the Timescape model be derived from the behaviour of the quanta?
-- Why do light and gravitational waves have the same speed, and why do they bend equally near a mass?
-- How are the quanta connected to each other, and does this cause any measurable deviation for light or gravitational waves?
-- Where in the medium does the energy go that light gives up during expansion?
-- Does the rotation of the quanta allow magnetic monopoles?
-- Why does uniform vacuum energy not affect the growth of the quanta?
-- Why do all knots fall the same way, that is, why are their inertial and gravitational masses equal?
-- Does a horizonless black hole radiate, and if so, how fast?
-- Could a gravitational-wave background have formed when the quanta appeared?
-- What produces the 1/r fall-off of the compression? Ordinary elastic displacement does not; a steady energy exchange proportional to mass does to first order, but its simplest form gives only 21.5″/century for Mercury instead of the measured 43″.
-- Can the ~35% clock-rate difference between walls and voids be derived?
-- Why are the constants of nature stable? The quanta grow while matter does not (A9), yet the fine-structure constant is constant to at least one part in a million (quasars, the Oklo reactor) and G changes by less than about 10⁻¹² per year. This needs an explanation, for example that matter always measures itself against the local quanta.
-- Which knot types are stable, and do they match the measured particle families?
-- How does the rotation of space quanta in units of ħ lead to the portions of the whole light wave (E = hf) and to the behaviour of single photons?
-- Why is ħ the unit of rotation of the space quanta, and why is it the same for every particle? Can the quantization of charge be derived from the topology of the knots?
-- Can the dark-to-ordinary matter ratio of 5.4 be derived from knot formation, or the threshold a₀ ≈ cH₀/2π from the growth of the quanta?
+The technical counterpart of the [open questions](../../README.md#open-questions) in the README, with the same numbering.
+
+### The most urgent ones
+
+**1. Why does a gravitational wave stretch and squeeze space instead of shaking it sideways?**\
+The medium currently has displacement and rotation, both vectors, so its waves are at most spin 1 in character. The measured spin 2 polarization probably needs a further, tensor-like degree of freedom (for example the quanta's own shape, A2) with its own equation of motion. [Calculations, 9.2](calculations.md#92-two-transverse-waves)
+
+**2. If space is grainy, why does the highest-energy light not arrive late?**\
+How are the quanta coupled to each other, and why is η ≲ 10⁻⁹ for a quadratic delay if ℓ₀ ≥ ~10⁻²³ m? Is there a symmetry that cancels the quadratic term? If not, the rule ℓ ∝ 1/T (A6), the minimum size or A10 has to change. [Calculations, 2](calculations.md#2-light) and [5.3](calculations.md#53-quantum-size-in-the-past-the-lower-bound)
+
+**3. Why is space around a planet compressed in exactly the right way?**\
+From which equation of motion does the rule u = 1 − 2GM/(c²r), and with it the Schwarzschild metric, follow? What produces the 1/r fall-off? Ordinary elastic displacement does not; a steady energy exchange proportional to mass does to first order, but its simplest form gives only 21.5″/century for Mercury instead of the measured 43″. [Calculations, 1.3](calculations.md#13-where-does-the-1r-come-from)
+
+**4. How can space be both compressible and incompressible?**\
+Statically the medium is compressed (A3, A4), but dynamically it is assumed to be incompressible (ν → 1/2). Then c_L → ∞ and pressure propagates instantaneously, which may also conflict with relativity. [Calculations, 3](calculations.md#3-gravitational-waves-and-rotation)
+
+### About light and matter
+
+**5. If light is a wave, why does it arrive in portions?**\
+How does the angular momentum of the space quanta in units of ħ (A13) lead to the portions E = hf of the whole wave and to single-photon statistics? Why is the unit ħ, and why is it the same for every particle? [Calculations, 9.6](calculations.md#96-a13-and-e--hf-a-conditional-link)
+
+**6. Why does everything fall the same way, from a feather to a planet?**\
+Why are the inertial and gravitational masses of every knot equal (equivalence principle)? This does not follow from the common medium alone; the equality of the coupling has to be derived.
+
+**7. Which knots can last, and are they the known particles?**\
+Which knot types are stable under the equations of motion of the medium, and do they match the measured particle families, masses and charges?
+
+**8. How does a charged knot create an electric field?**\
+How do the knots couple to the field **φ** (Gauss's law, motion of charged matter)? What corresponds to the scalar potential Φ? Can the quantization of charge be derived from the topology of the knots? [Calculations, 9.3–9.4](calculations.md#94-maxwells-equations)
+
+**9. Why are light and gravitational waves equally fast?**\
+What leads to the relations ρ = μ/c² and ρj = γ/c² (A12)? Why do both waves propagate in the same metric, that is, why are their deflection and Shapiro delay equal? [Calculations, 9.5](calculations.md#95-a12-equal-speeds)
+
+**10. Can a lone magnetic pole exist?**\
+Does the rotation of the quanta give a compact U(1) theory with a finite-energy monopole? It does not follow from 360° periodicity alone. [Calculations, 9.7](calculations.md#97-consequences)
+
+### About the universe
+
+**11. Do the quanta really make clocks run slower around galaxies than in empty regions?**\
+Can the Timescape model, including its ~35% clock-rate difference between walls and voids, be derived from the behaviour of the medium? [Calculations, 5.1–5.2](calculations.md#5-cosmology)
+
+**12. If the quanta grow, why do the constants of nature not change?**\
+The quanta grow while matter does not (A9), yet the fine-structure constant is constant to at least one part in a million (quasars, the Oklo reactor) and G changes by less than about 10⁻¹² per year. Which mechanism ensures this?
+
+**13. Where does the energy go that light loses during expansion?**\
+Which energy term grows by dU = +P_light·dV? It cannot be the quanta's own heat, because by A6 that also decreases. Elastic or kinetic energy would need an equation of motion for the expansion. [Calculations, 4](calculations.md#4-thermodynamics)
+
+**14. Why does the enormous energy of empty space not affect the expansion?**\
+Why does uniform vacuum energy not affect the growth of the quanta? This too needs the missing equation of motion for the expansion. [Calculations, 10](calculations.md#10-vacuum-energy)
+
+**15. Why is there just five times as much dark matter as ordinary matter?**\
+Can the ratio of 5.4 be derived from knot formation, or the acceleration threshold a₀ ≈ cH₀/2π from the growth of the quanta? [Calculations, 8](calculations.md#8-dark-matter)
+
+### About the extremes
+
+**16. What stops matter falling into a black hole at the boundary, and does it stay stable?**\
+What dynamics ends the Schwarzschild metric at a surface r₀ > r_s, is the resulting object stable, and how strongly does it reflect waves? [Calculations, 6](calculations.md#6-black-holes)
+
+**17. Does such a black hole "without a boundary" radiate?**\
+Is there Hawking-like radiation without a horizon, and if so, at what temperature and rate? [Calculations, 7](calculations.md#7-far-future)
+
+**18. Were gravitational waves born when the quanta appeared?**\
+Did a gravitational-wave background form when the quanta appeared, with what spectrum, and can it be distinguished from inflationary B-modes?
+
+### The big question
+
+**19. Can QSC explain the strangeness of the quantum world?**\
+How do superposition, measurement and entanglement arise from the medium? By Bell's theorem a purely local, classical medium cannot, under the usual assumptions, reproduce the measured violation of Bell inequalities, so a new element is needed.
 
 ## Reproducing the results
 
