@@ -31,11 +31,91 @@ A projekt nem egy kész fizikai elmélet, hanem e gondolat mentén végzett nyí
 - A fény és a gravitációs hullám ugyanannak a közegnek két rezgési módja. A kvantumok forgásából a Maxwell-egyenletek és az E = hf összefüggés is levezethető.
 - Több új, a standard modellben nem szereplő jóslatot ad, és egyik számítás sem ütközik mért értékkel.
 
+## Kétféle olvasat
+
+- **Ha a gondolat érdekel:** az [Ismert fogalmak a QSC szemével](#ismert-fogalmak-a-qsc-szemével) és a [Tesztelhető jóslatok](#tesztelhető-jóslatok) rész képletek nélkül, ismeretterjesztő szinten mutatja be a sejtést.
+- **Ha a számok is érdekelnek:** a [Részletesen](#részletesen-számok-és-levezetések) rész az alapfeltevésektől az ábrás tipikus helyzeteken át a mért értékekkel való összevetésig tart. A teljes levezetések a [`docs/szamitasok.md`](docs/szamitasok.md) fájlban, a számoló programok a [`scripts/`](scripts/) mappában vannak.
+
 ## Mit jelent itt a kvantum?
 
 A QSC-ben a kvantum a tér elemi szerkezeti egységét jelenti. A sejtés alapja, hogy a tér nem folytonos, hanem diszkrét egységekből áll. Ezek nem a térben elhelyezkedő részecskék, hanem magának a térnek az alkotóelemei.
 
 A kvantáltság tehát a tér szerkezetére vonatkozik, nem kvantummechanikai előfeltevésre. A távlati cél annak vizsgálata, hogy a kvantummechanika és a makroszkopikus fizika visszavezethető-e ugyanazon egyszerű fizikai elvekre.
+
+## Ismert fogalmak a QSC szemével
+
+Ez a rész az ismeretterjesztésből ismert fogalmakon mutatja meg, miben gondolkodik másképp a QSC. Minden pontnál ott van, mit mond a mai fizika, és mit a QSC. A képletek és a levezetések lejjebb és a [`docs/`](docs/) mappában vannak.
+
+**Tér és téridő.** *Mai fizika:* az általános relativitáselmélet szerint a téridő folytonos, és a tömeg meggörbíti. *QSC:* a tér apró, hézag nélkül illeszkedő, rugalmas térkvantumokból áll. A „görbület” ezek összenyomódása: a tömeg közelében a kvantumok kisebbek, és lassabb bennük a rezgésátadás. Ugyanazokat a számokat adja, mint Einstein elmélete (a Merkúr pályája, a fényelhajlás), csak szemléletes képpel.
+
+**Anyag és tömeg.** *Mai fizika:* az anyag elemi részecskékből áll, amelyek a térben mozognak. *QSC:* az anyag a tér csomója, vagyis sűrűn összenyomott, összecsavarodott kvantumok. Ezért esik minden test egyformán (ekvivalencia-elv): mindegyik ugyanabból a közegből van. Az E = mc² a csomóban tárolt deformációs energia.
+
+**Idő és időlassulás.** *Mai fizika:* az idő a téridő része, erős gravitációban lassabban telik. *QSC:* az idő az az ütem, ahogy a kvantumok egymásnak továbbadják a rezgést. Összenyomott kvantumokban ez lassabb. Ez a gravitációs időlassulás, amelyet a GPS-műholdak óráinál naponta korrigálni kell.
+
+**Gravitáció.** *Mai fizika:* Einsteinnél a testek a görbült téridőben a „legegyenesebb” pályán mozognak. *QSC:* egy test belsejében folyamatos rezgés zajlik. A nagy tömeg felőli oldalán ez lassabb, ezért a test arra fordul, ahogy a fény is a lassabb közeg felé törik. Ebből pontosan kijön Newton törvénye.
+
+**A fény: hullám vagy részecske?** *Mai fizika:* a fény kettős természetű: interferál, mint egy hullám, de adagokban, fotonokban nyelődik el (fotoeffektus). *QSC:* **a fény tisztán hullám**, a térkvantumok saját elfordulásának hulláma. A részecskeszerű viselkedés nem a fényé, hanem a téré: egy térkvantum forgása csak ħ (Planck-állandó) egységekben változhat, ezért a fény energiája is csak E = hf adagokban adható át. A Planck-állandó így fizikai jelentést kap: egy térkvantum legkisebb forgásegysége.
+
+**Elektromágnesesség.** *Mai fizika:* az elektromos és a mágneses tér önálló mező, a Maxwell-egyenletek írják le. *QSC:* mindkettő a kvantumok forgása. Az elektromos tér a forgás sebessége, a mágneses tér a forgás örvénye. Ebből matematikailag pontosan kijönnek a Maxwell-egyenletek; egy forgásra rugalmas közegre ezt James MacCullagh már 1839-ben megmutatta.
+
+**Gravitációs hullámok.** *Mai fizika:* a téridő fodrozódása, amelyet 2015 óta mér a LIGO. *QSC:* ugyanabban a közegben futó nyírási hullám, a kvantumok váltakozva nyúlnak és lapulnak. Mivel a fényt és a gravitációs hullámot ugyanaz a közeg viszi, pontosan ugyanolyan gyorsak. Ezt 2017-ben egy neutroncsillag-ütközésnél meg is mérték.
+
+**Tágulás és sötét energia.** *Mai fizika:* a világegyetem tágulása gyorsul, ezt egy ismeretlen sötét energia okozza, amely a világegyetem kb. 69%-a. *QSC:* a kvantumok lassan nőnek és hűlnek, a számuk nem változik. Sötét energia nincs: a gyorsulás látszat, mert az anyagban gazdag régiókban lassabban jár az óra, mint az üres térségekben (ez a Timescape-modell gondolata).
+
+**Vöröseltolódás.** *Mai fizika:* a távoli galaxisok fénye a tágulás miatt megnyúlik. Hogy hova lesz az energiája, az kényes kérdés. *QSC:* a fény a kvantumokkal együtt nyúlik, és az energiája nem vész el: munkát végez a növekvő kvantumokon.
+
+**Vákuumenergia.** *Mai fizika:* a kvantumelmélet szerint az üres térnek óriási energiája van, amely kb. 10¹²³-szor erősebben gravitálna, mint amit látunk. Ez a fizika talán legrosszabb jóslata. *QSC:* a gravitáció az összenyomódás *különbségeit* követi. Az egyenletes vákuumenergia nem sűrít semmit, ezért nem gravitál.
+
+**Fekete lyukak.** *Mai fizika:* az eseményhorizonton túlról semmi nem jut ki, középen szingularitás van, és a Hawking-sugárzás miatt felmerül, hogy az információ elvész. *QSC:* nincs átléphető horizont és nincs szingularitás. A kvantumok szinte nulla vastagságú rétegekké lapulnak, a fény kijut, csak extrém módon megnyúlik, az információ megmarad. Jóslat: összeolvadás után gravitációshullám-visszhangok.
+
+**Sötét anyag.** *Mai fizika:* a galaxisok gyorsabban forognak, mint a látható anyag alapján kellene, ezt egy láthatatlan anyagnak tulajdonítják (kb. 27%). *QSC:* két lehetőség van. Vagy töltés (csavarodás) nélküli egyszerű csomók, amelyekkel a fény nem hat kölcsön. Vagy kvantumméret-hatás a galaxisok szélén, ahol a gravitáció már nagyon gyenge.
+
+**Kvantumfizika és relativitáselmélet.** *Mai fizika:* a két elmélet nem egyeztethető össze, ez a kvantumgravitáció nyitott problémája. *QSC:* mindkettő ugyanannak a közegnek a viselkedése. A gravitáció a kvantumok összenyomódása, a fény és az elektromágnesesség a forgásuk, az adagosság a forgás egységéből jön. A szuperpozíció és az összefonódás magyarázata még hiányzik.
+
+## Tesztelhető jóslatok
+
+Minden pontnál ott van, mit vár a mai fizika, mit a QSC, és milyen méréssel lehet eldönteni.
+
+**1. A proton soha nem bomlik el.** *Mai fizika:* a nagy egyesített elméletek szerint a proton rendkívül hosszú idő, legalább 10³⁴ év alatt elbomlik. A japán Super-Kamiokande eddig egyet sem látott. *QSC:* a proton csomó, amelyet csak egy antiproton tud kioldani, ezért magától soha nem bomlik el. *Ellenőrzés:* a készülő, sokkal nagyobb Hyper-Kamiokande. Ha protonbomlást lát, a QSC-nek ez a része megdől.
+
+**2. Az antianyag pontosan ugyanúgy esik, mint az anyag.** *Mai fizika:* Einstein elmélete is ezt várja; a CERN ALPHA-g kísérlete 2023-ban kimutatta, hogy az antihidrogén lefelé esik. *QSC:* az antianyag ugyanannak a közegnek a tükörképi csavarodású csomója, ezért pontosan ugyanúgy kell esnie. *Ellenőrzés:* a pontosabb ALPHA-g, AEgIS és GBAR mérések. Ez nem különbözteti meg a két elméletet, de bármilyen eltérés a QSC-t cáfolná.
+
+**3. A Hubble-állandó függ attól, merre nézünk.** *Mai fizika:* a tágulás mai ütemére a közeli csillagokból kb. 73, a háttérsugárzásból kb. 67 km/s/Mpc jön ki. Ez a „Hubble-feszültség”, amire nincs elfogadott magyarázat. *QSC:* ahol a fény sok üres térségen halad át, ott gyorsabbnak tűnik a tágulás, ezért a mért érték a látóirány környezetétől függ. *Ellenőrzés:* a különböző irányokban és környezetben mért Hubble-állandók összevetése.
+
+**4. Gravitációshullám-visszhangok fekete lyukak összeolvadása után.** *Mai fizika:* az összeolvadás után a jel simán lecseng, utána nincs semmi. *QSC:* ha a kvantumoknak van legkisebb mérete, a fekete lyuk felszíne részben visszaveri a hullámot, és csillagtömegű fekete lyukaknál 0,04–0,5 másodperc múlva gyenge visszhangok jönnek. *Ellenőrzés:* a LIGO–Virgo–KAGRA nyilvános adatai. Volt már ilyen bejelentés, de megerősítés még nincs.
+
+**5. Nincs ősi gravitációshullám-háttér.** *Mai fizika:* a legelterjedtebb modell, az infláció szerint a legkorábbi pillanatokból gravitációs hullámok maradtak, amelyek a háttérsugárzás polarizációjában (B-módusok) látszanának. *QSC:* nincs szükség inflációra, és a kvantumok megjelenése előtti korból nem maradhatott ilyen háttér. *Ellenőrzés:* BICEP/Keck, Simons Observatory, LiteBIRD. Ha megtalálják az ősi B-módusokat, az komoly gond a QSC-nek.
+
+**6. A legnagyobb energiájú fény egy kicsit lassabb.** *Mai fizika:* a fénysebesség minden energián pontosan ugyanakkora. *QSC:* a tér rácsszerkezete miatt a legrövidebb hullámú fény kicsit lassabb, és a késés az energia négyzetével nő. *Ellenőrzés:* távoli gammakitörések fotonjainak érkezési ideje (LHAASO, CTA). A mostani mérések szerint a kvantumok legfeljebb 4·10⁻²⁶ m-esek.
+
+**7. A forgó Föld csavarása eltérhet Einsteintől.** *Mai fizika:* a forgó test magával húzza a téridőt (frame dragging), ennek mértéke pontosan meghatározott. *QSC:* ha a kvantumok nyírási és összenyomási tulajdonságai függetlenek, ez az arány kicsit eltérhet. *Ellenőrzés:* a LARES-2 műhold pontosabb mérései.
+
+**8. A sötét anyag részecskéinek csak bizonyos tömegei lehetnek** (ha a sötét anyag csomókból áll). *Mai fizika:* a jelölt részecskék tömege széles tartományban bármekkora lehet. *QSC:* csak a stabil csomótípusoknak megfelelő, diszkrét tömegek lehetségesek. *Ellenőrzés:* XENONnT, LZ és más földalatti detektorok.
+
+**9. A galaxisok gyorsulási küszöbe a kozmikus tágulással együtt változik** (ha a sötét anyag kvantumméret-hatás). *Mai fizika:* a galaxisok forgásában megfigyelhető egy jellegzetes gyorsulási küszöb, amely furcsa módon szinte pontosan megegyezik a tágulásból képzett értékkel. A standard modellben ez véletlen. *QSC:* nem véletlen, mert ugyanaz a közeg felel mindkettőért. Ezért régebben, amikor gyorsabb volt a tágulás, a küszöb is más volt. *Ellenőrzés:* nagyon távoli galaxisok forgási görbéi (JWST, ALMA).
+
+**10. Léteznek mágneses monopólusok.** *Mai fizika:* minden mágnesnek két pólusa van; magányos északi vagy déli pólust még senki nem talált, bár több egyesített elmélet is jósolja. *QSC:* a kvantumok elfordulása 360° után visszatér önmagába. Az ilyen „körbeérő” forgásban a töltésnek kvantáltnak kell lennie, és léteznie kell magányos mágneses pólusnak is (egy csavarodási csomónak). *Ellenőrzés:* a CERN MoEDAL kísérlete és az IceCube.
+
+**11. A fény és a gravitációs hullám ugyanúgy „érzi” a tér szemcsésségét.** *Mai fizika:* a kettő két különböző dolog, közös eltérést semmi nem jósol. *QSC:* mindkettő ugyanazon a rácson fut, ezért ha egyszer valamelyiknél kimérhető lesz a rács miatti késés, a másiknál ugyanazt a kvantumméretet kell adnia. *Ellenőrzés:* olyan események, amelyeket fényben és gravitációs hullámban is látunk, mint a 2017-es neutroncsillag-ütközés.
+
+## Idővonal
+
+```mermaid
+timeline
+    title A világegyetem a QSC szerint
+    legkésőbb ~1 s : A térkvantumok megjelenése (ha ma ~4·10⁻²⁶ m-esek)
+    ~3 perc : Könnyű elemek keletkezése
+    ~380 ezer év : A háttérsugárzás felszabadul
+    13–15 milliárd év : Ma (a falakban mért kor)
+    ~410 milliárd év : A kvantumok elérik a proton méretét (legkorábban)
+    ~750 milliárd év : A látható fény elnémul (legkorábban)
+```
+
+---
+
+## Részletesen: számok és levezetések
+
+Ez a rész azoknak szól, akiket a pontos feltevések, képletek és mért értékek is érdekelnek. Ettől ellenőrizhető a sejtés.
 
 ## Alapfeltevések
 
@@ -165,19 +245,6 @@ A standard modellben ez véletlen; a QSC-ben természetes lenne, mert ugyanaz a 
 | A háttérsugárzás csúcsai | működik | nehezen magyarázható |
 | Kell-e új anyag | igen | nem |
 
-## Idővonal
-
-```mermaid
-timeline
-    title A világegyetem a QSC szerint
-    legkésőbb ~1 s : A térkvantumok megjelenése (ha ma ~4·10⁻²⁶ m-esek)
-    ~3 perc : Könnyű elemek keletkezése
-    ~380 ezer év : A háttérsugárzás felszabadul
-    13–15 milliárd év : Ma (a falakban mért kor)
-    ~410 milliárd év : A kvantumok elérik a proton méretét (legkorábban)
-    ~750 milliárd év : A látható fény elnémul (legkorábban)
-```
-
 ## Mit magyaráz meg?
 
 A mai fizikában az alábbiak közül sok külön alapfeltevés. A QSC-ben mind ugyanannak a közegnek a következménye:
@@ -226,20 +293,6 @@ A mai fizikában az alábbiak közül sok külön alapfeltevés. A QSC-ben mind 
 | Gravitációshullám-visszhang | 0,04–0,5 s | nincs megerősített | tesztelhető |
 
 A mért értékek egy részét forrásból még ellenőrizni kell; lásd a [`docs/szamitasok.md`](docs/szamitasok.md) végét.
-
-## Tesztelhető jóslatok
-
-1. **A proton örökké stabil**, mert csomó, amit csak az antiproton oldhat ki. A nagy egyesített elméletek protonbomlást jósolnak.
-2. **Az antianyag pontosan ugyanúgy esik**, mint az anyag (CERN ALPHA-g).
-3. **A Hubble-állandó a látóirány környezetétől függ**: ahol a fény több üregen halad át, gyorsabbnak tűnik a tágulás.
-4. **Gravitációshullám-visszhangok** fekete lyukak összeolvadása után, ha a kvantumoknak van legkisebb mérete (LIGO–Virgo–KAGRA nyílt adatok).
-5. **Nincs ősi gravitációshullám-háttér** a kvantumok megjelenése előtti korból.
-6. **Rácsszerkezet extrém energián**: a legnagyobb energiájú gamma-fotonok kissé késhetnek, a késés az energia négyzetével nő (LHAASO, CTA).
-7. **A frame dragging aránya** eltérhet a GR-től, ha a nyírási és az összenyomási csatolás független (LARES-2).
-8. **A sötét anyag részecskéi** (A változat) csak a stabil csomótípusoknak megfelelő tömegűek lehetnek (XENONnT, LZ).
-9. **A galaxisok gyorsulási küszöbe** (B változat) a tágulási ütemhez kötött: a₀ ≈ cH₀/2π, és ha H₀ korszakonként más volt, a távoli galaxisokban más a küszöb is.
-10. **Mágneses monopólusoknak létezniük kell**, mert a kvantumok elfordulása „körbeérő” szög (MoEDAL, IceCube).
-11. **A fény és a gravitációs hullám rácskorrekciója közös**: ugyanazzal az ℓ-lel, csak négyzetes (és magasabb páros) tagokban, lineáris tag nélkül.
 
 ## Nyitott kérdések
 

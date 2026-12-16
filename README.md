@@ -31,11 +31,91 @@ The project is not a finished physical theory but an open, continuously evolving
 - Light and gravitational waves are two vibration modes of the same medium. Maxwell's equations and the relation E = hf can both be derived from the rotation of the quanta.
 - It makes several new predictions not contained in the standard model, and no calculation conflicts with a measured value.
 
+## Two ways to read this
+
+- **If you are interested in the idea:** [Familiar concepts through QSC](#familiar-concepts-through-qsc) and [Testable predictions](#testable-predictions) present the conjecture without formulas, at popular-science level.
+- **If you also want the numbers:** the [In detail](#in-detail-numbers-and-derivations) part runs from the assumptions through the illustrated typical situations to the comparison with measured values. Full derivations are in [`docs/en/calculations.md`](docs/en/calculations.md), the calculation scripts in [`scripts/`](scripts/).
+
 ## What does "quantum" mean here?
 
 In QSC, a quantum is an elementary structural unit of space. The conjecture is based on the idea that space is not continuous but made of discrete units. These are not particles located in space, but the constituents of space itself.
 
 Quantization therefore refers to the structure of space, not to a quantum-mechanical presupposition. The long-term goal is to examine whether quantum mechanics and macroscopic physics can be traced back to the same simple physical principles.
+
+## Familiar concepts through QSC
+
+This section uses concepts known from popular science to show where QSC thinks differently. Each point says what today's physics holds and what QSC proposes. Formulas and derivations are further down and in the [`docs/`](docs/) folder.
+
+**Space and spacetime.** *Today's physics:* in general relativity spacetime is continuous and mass curves it. *QSC:* space consists of tiny, elastic space quanta that fit together without gaps. "Curvature" is their compression: near a mass the quanta are smaller and pass vibration on more slowly. It gives the same numbers as Einstein's theory (Mercury's orbit, light deflection), only with an intuitive picture.
+
+**Matter and mass.** *Today's physics:* matter consists of elementary particles moving through space. *QSC:* matter is a knot of space, that is, tightly compressed and twisted quanta. This is why all bodies fall the same way (equivalence principle): they are all made of the same medium. E = mc² is the deformation energy stored in the knot.
+
+**Time and time dilation.** *Today's physics:* time is part of spacetime and runs slower in strong gravity. *QSC:* time is the rate at which the quanta pass vibration on to each other. In compressed quanta it is slower. This is gravitational time dilation, which has to be corrected for daily in GPS satellite clocks.
+
+**Gravity.** *Today's physics:* in Einstein's theory bodies follow the "straightest" path in curved spacetime. *QSC:* there is constant vibration inside a body. On the side facing a large mass it is slower, so the body turns that way, just as light bends towards a slower medium. Newton's law follows exactly.
+
+**Light: wave or particle?** *Today's physics:* light has a dual nature: it interferes like a wave, but is absorbed in portions, photons (photoelectric effect). *QSC:* **light is purely a wave**, the wave of the space quanta's own rotation. The particle-like behaviour belongs not to light but to space: the rotation of a space quantum can only change in units of ħ (Planck's constant), so the energy of light can only be handed over in portions of E = hf. Planck's constant thus gets a physical meaning: the smallest unit of rotation of a space quantum.
+
+**Electromagnetism.** *Today's physics:* electric and magnetic fields are independent fields described by Maxwell's equations. *QSC:* both are the rotation of the quanta. The electric field is the rate of rotation, the magnetic field is its vortex. Maxwell's equations follow exactly; for a rotationally elastic medium James MacCullagh showed this as early as 1839.
+
+**Gravitational waves.** *Today's physics:* ripples of spacetime, measured by LIGO since 2015. *QSC:* a shear wave in the same medium: the quanta alternately stretch and flatten. Since light and gravitational waves are carried by the same medium, they travel at exactly the same speed. This was measured in 2017 in a neutron-star collision.
+
+**Expansion and dark energy.** *Today's physics:* the expansion of the universe is accelerating, driven by an unknown dark energy making up about 69% of the universe. *QSC:* the quanta slowly grow and cool; their number does not change. There is no dark energy: the acceleration is apparent, because clocks run slower in matter-rich regions than in empty ones (the idea of the Timescape model).
+
+**Redshift.** *Today's physics:* light from distant galaxies is stretched by the expansion. Where its energy goes is a delicate question. *QSC:* light stretches together with the quanta, and its energy is not lost: it does work on the growing quanta.
+
+**Vacuum energy.** *Today's physics:* according to quantum theory empty space has an enormous energy that would gravitate about 10¹²³ times more strongly than what we see. This is perhaps the worst prediction in physics. *QSC:* gravity follows *differences* in compression. Uniform vacuum energy compresses nothing, so it does not gravitate.
+
+**Black holes.** *Today's physics:* nothing gets out from beyond the event horizon, there is a singularity at the centre, and Hawking radiation raises the possibility that information is lost. *QSC:* there is no crossable horizon and no singularity. The quanta flatten into layers of almost zero thickness; light gets out but is extremely stretched, and information is preserved. Prediction: gravitational-wave echoes after mergers.
+
+**Dark matter.** *Today's physics:* galaxies rotate faster than their visible matter allows; this is attributed to invisible matter (about 27%). *QSC:* there are two possibilities. Either simple knots without charge (twist), which light does not interact with. Or a quantum-size effect at the edges of galaxies, where gravity is already very weak.
+
+**Quantum physics and relativity.** *Today's physics:* the two theories cannot be reconciled; this is the open problem of quantum gravity. *QSC:* both are the behaviour of the same medium. Gravity is the compression of the quanta, light and electromagnetism are their rotation, and the portions come from the unit of rotation. An explanation of superposition and entanglement is still missing.
+
+## Testable predictions
+
+Each point says what today's physics expects, what QSC expects, and which measurement can decide.
+
+**1. The proton never decays.** *Today's physics:* according to grand unified theories, the proton decays over an extremely long time, at least 10³⁴ years. Japan's Super-Kamiokande has not seen a single decay so far. *QSC:* the proton is a knot that only an antiproton can untie, so it never decays on its own. *Test:* the coming, much larger Hyper-Kamiokande. If it sees proton decay, this part of QSC fails.
+
+**2. Antimatter falls exactly like matter.** *Today's physics:* Einstein's theory expects the same; in 2023 CERN's ALPHA-g experiment showed that antihydrogen falls down. *QSC:* antimatter is a mirror-twisted knot of the same medium, so it must fall in exactly the same way. *Test:* more precise ALPHA-g, AEgIS and GBAR measurements. This does not distinguish the two theories, but any difference would refute QSC.
+
+**3. The Hubble constant depends on the direction we look.** *Today's physics:* nearby stars give about 73 km/s/Mpc for today's expansion rate, the background radiation about 67. This is the "Hubble tension", which has no accepted explanation. *QSC:* where light crosses many empty regions, expansion appears faster, so the measured value depends on the environment along the line of sight. *Test:* comparing Hubble constants measured in different directions and environments.
+
+**4. Gravitational-wave echoes after black-hole mergers.** *Today's physics:* after a merger the signal dies away smoothly, and nothing follows. *QSC:* if the quanta have a minimum size, the black hole's surface partly reflects the wave, and for stellar-mass black holes faint echoes arrive 0.04–0.5 seconds later. *Test:* open LIGO–Virgo–KAGRA data. Such claims have been made, but none is confirmed.
+
+**5. No primordial gravitational-wave background.** *Today's physics:* in the most popular model, inflation, gravitational waves left over from the earliest moments would show in the polarization of the background radiation (B-modes). *QSC:* inflation is not needed, and no such background can remain from before the quanta appeared. *Test:* BICEP/Keck, Simons Observatory, LiteBIRD. If primordial B-modes are found, QSC is in serious trouble.
+
+**6. The highest-energy light is slightly slower.** *Today's physics:* the speed of light is exactly the same at every energy. *QSC:* because of the lattice structure of space, the shortest-wavelength light is slightly slower, with a delay growing as the square of the energy. *Test:* arrival times of photons from distant gamma-ray bursts (LHAASO, CTA). Current measurements limit the quanta to at most 4·10⁻²⁶ m.
+
+**7. The twisting by the rotating Earth may differ from Einstein.** *Today's physics:* a rotating body drags spacetime along (frame dragging) by a precisely defined amount. *QSC:* if the shear and compression properties of the quanta are independent, this ratio may differ slightly. *Test:* more precise measurements by the LARES-2 satellite.
+
+**8. Dark-matter particles can only have certain masses** (if dark matter consists of knots). *Today's physics:* candidate particles may have almost any mass over a wide range. *QSC:* only discrete masses corresponding to stable knot types are possible. *Test:* XENONnT, LZ and other underground detectors.
+
+**9. The acceleration threshold of galaxies changes with cosmic expansion** (if dark matter is a quantum-size effect). *Today's physics:* galaxy rotation shows a characteristic acceleration threshold that, curiously, almost exactly equals a value built from the expansion rate. In the standard model this is a coincidence. *QSC:* it is not a coincidence, because the same medium is responsible for both. So in the past, when expansion was faster, the threshold was different. *Test:* rotation curves of very distant galaxies (JWST, ALMA).
+
+**10. Magnetic monopoles exist.** *Today's physics:* every magnet has two poles; no one has found an isolated north or south pole, although several unified theories predict one. *QSC:* the rotation of the quanta returns to itself after 360°. In such "closing" rotation charge must be quantized, and isolated magnetic poles (twist knots) must exist. *Test:* CERN's MoEDAL experiment and IceCube.
+
+**11. Light and gravitational waves "feel" the graininess of space in the same way.** *Today's physics:* they are two different things, and nothing predicts a common deviation. *QSC:* both run on the same lattice, so if a lattice-induced delay is ever measured for one, the other must give the same quantum size. *Test:* events seen both in light and in gravitational waves, like the 2017 neutron-star collision.
+
+## Timeline
+
+```mermaid
+timeline
+    title The universe according to QSC
+    at most ~1 s : Space quanta appear (if they are ~4·10⁻²⁶ m today)
+    ~3 minutes : Light elements form
+    ~380 thousand years : Background radiation is released
+    13–15 billion years : Today (age measured in the walls)
+    ~410 billion years : Quanta reach the size of a proton (earliest)
+    ~750 billion years : Visible light falls silent (earliest)
+```
+
+---
+
+## In detail: numbers and derivations
+
+This part is for readers who also want the exact assumptions, formulas and measured values. This is what makes the conjecture checkable.
 
 ## Assumptions
 
@@ -165,19 +245,6 @@ In the standard model this is a coincidence; in QSC it would be natural, because
 | Peaks of the background radiation | works | hard to explain |
 | New matter needed | yes | no |
 
-## Timeline
-
-```mermaid
-timeline
-    title The universe according to QSC
-    at most ~1 s : Space quanta appear (if they are ~4·10⁻²⁶ m today)
-    ~3 minutes : Light elements form
-    ~380 thousand years : Background radiation is released
-    13–15 billion years : Today (age measured in the walls)
-    ~410 billion years : Quanta reach the size of a proton (earliest)
-    ~750 billion years : Visible light falls silent (earliest)
-```
-
 ## What does it explain?
 
 In today's physics many of the following are separate assumptions. In QSC they all follow from the same medium:
@@ -226,20 +293,6 @@ In today's physics many of the following are separate assumptions. In QSC they a
 | Gravitational-wave echoes | 0.04–0.5 s | none confirmed | testable |
 
 Some measured values still need to be checked against sources; see the end of [`docs/en/calculations.md`](docs/en/calculations.md).
-
-## Testable predictions
-
-1. **The proton is absolutely stable**, because it is a knot that only an antiproton can untie. Grand unified theories predict proton decay.
-2. **Antimatter falls exactly like matter** (CERN ALPHA-g).
-3. **The Hubble constant depends on the environment along the line of sight**: where light crosses more voids, expansion appears faster.
-4. **Gravitational-wave echoes** after black-hole mergers, if the quanta have a minimum size (open LIGO–Virgo–KAGRA data).
-5. **No primordial gravitational-wave background** from before the quanta appeared.
-6. **Lattice structure at extreme energies**: the highest-energy gamma photons may arrive slightly late, with a delay growing as the square of the energy (LHAASO, CTA).
-7. **The frame-dragging ratio** may differ from GR if the shear and compression couplings are independent (LARES-2).
-8. **Dark-matter particles** (option A) can only have masses corresponding to stable knot types (XENONnT, LZ).
-9. **The acceleration threshold of galaxies** (option B) is tied to the expansion rate: a₀ ≈ cH₀/2π, so galaxies in earlier epochs should show a different threshold.
-10. **Magnetic monopoles must exist**, because the rotation of the quanta is an angle that closes on itself (MoEDAL, IceCube).
-11. **Light and gravitational waves share the same lattice correction**: with the same ℓ, only in quadratic (and higher even) terms, with no linear term.
 
 ## Open questions
 
