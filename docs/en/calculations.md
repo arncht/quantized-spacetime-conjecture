@@ -56,7 +56,7 @@ In the Schwarzschild description the radial speed is c·(1 − r_s/r) and the ta
 | Surface of a neutron star | ~0.66 c | ~0.81 c |
 | Photon sphere (1.5 r_s) | 0.33 c | 0.58 c |
 
-Lattice dispersion:
+Lattice dispersion (the same holds for light and gravitational waves, see 9.7):
 
 $$v_g\approx c\left(1-\frac{(k\ell)^2}{8}\right)$$
 
@@ -92,6 +92,12 @@ For a radiation-like quantum (U = aT⁴V, P = U/3V):
 $$dU=-P\,dV\;\Rightarrow\;T\,V^{1/3}=\text{const}\;\Rightarrow\;T\propto\frac{1}{\ell}$$
 
 If the heat of the quanta gravitates, it would act as extra radiation in the early universe. From N_eff = 2.99 ± 0.17 (ΔN_eff < 0.3), the thermal energy of the quanta can be at most about 7% of that of the photons.
+
+**Where does the energy of light go in redshift?** The energy of a photon is E = hc/λ, and λ stretches together with the quanta (λ ∝ ℓ), so E ∝ 1/ℓ. In standard cosmology the question of the lost energy is delicate, because there is no global energy conservation in expanding spacetime. QSC has an answer: the photon gas exerts pressure on the quanta (P = U/3V) and does work on them as they grow:
+
+$$dU_{	ext{light}}=-P\,dV\;\Rightarrow\;U_{	ext{light}}\propto V^{-1/3}\proptorac{1}{\ell}$$
+
+This is exactly the measured redshift and the T ∝ 1/ℓ cooling of the background radiation. The energy is therefore not lost but goes into the growth of the quanta. The same law also gives the rule ℓ ∝ 1/T (A6).
 
 ## 5. Cosmology
 
@@ -195,7 +201,7 @@ $$T_{\text{quantum}}<T_{\text{black hole}}<\sim8\cdot10^{21}\times T_{\text{quan
 
 ## 8. Dark matter
 
-**(A) Uncharged knots.** The amount of ordinary (baryonic) matter is fixed at about 5% independently by the light-element abundances and the background radiation; dark matter is about 27% (ratio ≈ 5.4). Dark matter therefore cannot be free protons, electrons or quarks; quarks combined into protons and neutrons after about 10 μs. Uncharged, sufficiently heavy knots existed before the background radiation, do not interact with light, and are stable.
+**(A) Uncharged knots.** The amount of ordinary (baryonic) matter is fixed at about 5% independently by the light-element abundances and the background radiation; dark matter is about 27% (ratio ≈ 5.4). Dark matter therefore cannot be free protons, electrons or quarks; quarks combined into protons and neutrons after about 10 μs. Uncharged, sufficiently heavy knots existed before the background radiation, carry no twist and therefore do not interact with light, and are stable.
 
 **(B) Quantum-size effect.** The acceleration threshold seen in galaxy rotation curves:
 
@@ -205,6 +211,103 @@ $$a_0\approx1.2\cdot10^{-10}\ \text{m/s}^2,\qquad \frac{cH_0}{2\pi}=\frac{3\cdot
 
 **Excluded candidate: black holes of stellar origin.** Microlensing rules them out over most mass ranges; as far as I know only the asteroid-mass window (about 10¹⁴–10¹⁹ kg) for primordial black holes remains open.
 
+## 9. Light and electromagnetism
+
+Light and gravitational waves are two vibration modes of the same medium: a gravitational wave is a wave of **shear** of the quanta, light is a wave of their **own rotation**. The calculations can be checked with [`scripts/elektromagnesesseg.py`](../../scripts/elektromagnesesseg.py).
+
+### 9.1 The medium
+
+Every quantum has two degrees of freedom: displacement (**u**) and its own rotation (**φ**). This is a micropolar (Cosserat) elastic medium. In the isotropic case the energy density is:
+
+$$W=\mu\,\varepsilon_{ij}\varepsilon_{ij}+\frac{\lambda}{2}(\operatorname{tr}\varepsilon)^2+\kappa\left|\tfrac12\nabla\times\mathbf u-\boldsymbol\varphi\right|^2+\frac{\gamma}{2}\left|\nabla\times\boldsymbol\varphi\right|^2$$
+
+The kinetic energy is ½ρ·u̇² + ½ρj·φ̇², where j is the rotational inertia of a quantum (roughly ℓ²/10). The κ term measures how far a quantum is rotated relative to the collective rotation of its surroundings.
+
+### 9.2 Two transverse waves
+
+The dispersion relation of transverse waves:
+
+$$\left[(\mu+\kappa)k^2-\rho\omega^2\right]\left[\gamma k^2+2\kappa-\rho j\omega^2\right]-\kappa^2k^2=0$$
+
+| Branch | k → 0 | For κ = 0 | Polarization | Corresponds to |
+| --- | --- | --- | --- | --- |
+| Shear | ω² ≈ (μ + κ/2)k²/ρ | ω = k√(μ/ρ) | two tensor modes, 45° apart (spin 2) | gravitational wave |
+| Rotation | ω² → 2κ/(ρj) | ω = k√(γ/(ρj)) | two vector modes, 90° apart (spin 1) | light |
+
+The number and type of polarizations follow by themselves; they do not have to be assumed.
+
+### 9.3 A11: the quanta rotate without friction
+
+If κ ≠ 0, the rotational branch has a frequency gap at k = 0, so the photon would have a mass: m_γc² = ħ√(2κ/(ρj)). The measured bound m_γ < 10⁻¹⁸ eV gives:
+
+$$\frac{\kappa}{\rho j}<1.2\cdot10^{-6}\ \text{s}^{-2}$$
+
+Compared with the quantum's own rotational scale (c²/ℓ²) this is at most 2·10⁻⁷⁴ (ℓ = 4·10⁻²⁶ m) or 3·10⁻⁹³ (Planck length). The coupling is therefore exactly zero, which a symmetry has to guarantee: the energy of a quantum cannot depend on its rotation, only on how it twists in a vortex-like way relative to its neighbours. This is the **gauge symmetry** of electromagnetism.
+
+The same condition explains why rotating, neutral celestial bodies have no magnetic field of their own. A rotating body creates a collective rotation of the quanta (½∇×**u**, frame dragging), and with κ = 0 this does not turn the quanta's own rotation (**φ**).
+
+### 9.4 Maxwell's equations
+
+With κ = 0 the Lagrangian of the rotational part is:
+
+$$L=\tfrac12\rho j\,\dot{\boldsymbol\varphi}^2-\tfrac12\gamma\,(\nabla\times\boldsymbol\varphi)^2$$
+
+This is exactly the electromagnetic Lagrangian ½(ε₀E² − B²/μ₀) if
+
+$$\mathbf E\propto-\dot{\boldsymbol\varphi},\qquad \mathbf B\propto\nabla\times\boldsymbol\varphi$$
+
+Then ∇·**B** = 0 and ∇×**E** = −∂**B**/∂t hold identically, and the equation of motion is ∇×**B** = (1/c²)∂**E**/∂t. The sources in Gauss's law are the knots (A10). This is MacCullagh's 1839 result on a "rotationally elastic ether", applied to the space quanta.
+
+Pictured: around a charge the quanta rotate steadily (electric field), and the magnetic field is where this rotation forms a vortex.
+
+### 9.5 A12: equal speeds
+
+$$c_{\text{GW}}^2=\frac{\mu}{\rho},\qquad c_{\text{light}}^2=\frac{\gamma}{\rho j}$$
+
+According to GW170817 the two are equal to within 10⁻¹⁵. This holds automatically if **the inertia of the medium comes from its own elastic energy**: ρ = μ/c² and ρj = γ/c². Then:
+
+- both speeds are exactly c,
+- ℓ drops out, so the growth of the quanta does not change the speed of light,
+- in compressed space both waves slow down and bend in the same way (same Shapiro delay).
+
+### 9.6 A13: E = hf
+
+Discrete space alone does not give energy in portions: on a classical lattice the amplitude of vibrations is continuous. Discreteness of the quanta's rotation does. For a circularly polarized wave, classical electrodynamics gives
+
+$$\frac{\text{energy}}{\text{angular momentum}}=\omega$$
+
+If the rotation (angular momentum) of a space quantum can only change in units of ħ, one portion carries
+
+$$E=\hbar\omega=hf$$
+
+This is the Planck–Einstein relation, and the photon's spin is ħ. In single-photon experiments (Grangier–Roger–Aspect, 1986) one portion can be absorbed by only one detector (knot), so two detectors never click at once. The meaning of Planck's constant in QSC: **the smallest unit of rotation of a space quantum.**
+
+### 9.7 Consequences
+
+1. **Magnetic monopoles.** Rotation is an angle and returns to itself after 360°. In such "closing" fields charge must be quantized (Dirac condition: e·g = n·h), and isolated magnetic poles must exist (Polyakov). In QSC this is a twist knot. None has been found so far (MoEDAL, IceCube), so they may be heavy and rare.
+2. **Common lattice correction.** Light and gravitational waves run on the same lattice: v ≈ c(1 − (kℓ)²/8), with the same ℓ and only in even powers. There is no linear (first-order) speed dependence.
+
+## 10. Vacuum energy
+
+According to quantum field theory, with a Planck-length cutoff the vacuum energy density is ~ħc/ℓ_P⁴ ≈ 5·10¹¹³ J/m³. The measured dark-energy density is ~5·10⁻¹⁰ J/m³, a mismatch of ~10¹²³. This is the largest known contradiction in physics.
+
+In QSC gravity follows the *differences* in compression of the quanta (A4). Uniform vacuum energy is the same everywhere, so it compresses nothing and does not gravitate. A similar idea exists in the mainstream (unimodular gravity). Consequence: the accelerating expansion is not caused by vacuum energy but by the different clock rates of walls and voids (section 5).
+
+## 11. The boundary between the micro and macro worlds
+
+A particle of mass m compresses the quanta at its own quantum size (Compton wavelength, ħ/mc) by:
+
+$$\delta u=\frac{2Gm}{c^2}\cdot\frac{mc}{\hbar}=2\left(\frac{m}{m_P}\right)^2,\qquad m_P=\sqrt{\frac{\hbar c}{G}}\approx2.18\cdot10^{-8}\ \text{kg}$$
+
+| Object | 2(m/m_P)² |
+| --- | --- |
+| Electron | 3.5·10⁻⁴⁵ |
+| Proton | 1.2·10⁻³⁸ |
+| Large molecule (25,000 u) | 7·10⁻³⁰ |
+| Planck mass (~22 µg) | 2 |
+
+At small masses the compression is unnoticeable and wave-like behaviour dominates. Above the Planck mass the Compton wavelength of a body is smaller than a single (Planck-size) quantum, so its wave nature cannot appear on the lattice and only compression (gravity) matters. QSC thus gives the same boundary that today's physics knows.
+
 ## Measured values to be verified
 
-The following were given from memory and must be checked against sources before publication: Cassini γ, Gravity Probe B, GW170817, GW170814 polarization, Hulse–Taylor pulsar, MICROSCOPE, N_eff (Planck), GRB 090510, Timescape formulas, Super-Kamiokande proton lifetime, ALPHA-g, a₀ (MOND acceleration), the allowed mass window for primordial black holes.
+The following were given from memory and must be checked against sources before publication: Cassini γ, Gravity Probe B, GW170817, GW170814 polarization, Hulse–Taylor pulsar, MICROSCOPE, N_eff (Planck), GRB 090510, Timescape formulas, Super-Kamiokande proton lifetime, ALPHA-g, a₀ (MOND acceleration), the allowed mass window for primordial black holes, the bounds on the time variation of the fine-structure constant and G, the photon mass bound (10⁻¹⁸ eV), MacCullagh (1839), Grangier–Roger–Aspect (1986), the vacuum-energy estimate.

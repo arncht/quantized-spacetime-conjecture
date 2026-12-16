@@ -85,6 +85,18 @@ Az első teljes számszerű ellenőrzés. Fő eredmények:
 - Sötét anyag: két lehetséges magyarázat (töltés nélküli csomók, illetve kvantumméret-hatás).
 - Távoli jövő: az anyag befagyott szigetekként marad meg; a fekete lyukak párolgása leállhat.
 
+### 2026. december 16. – A fény mint forgási hullám
+
+- A fény és a gravitációs hullám ugyanannak a közegnek két rezgési módja: a gravitációs hullám a kvantumok nyíródása, a fény a kvantumok saját elfordulása (új A7).
+- Ebből kijön, hogy a gravitációs hullám spinje 2, a fényé 1, és a forgási részből pontosan a Maxwell-egyenletek adódnak.
+- A11: a kvantumok súrlódás nélkül forognak. Ez a foton tömegtelensége és egyben az oka annak, hogy a forgó semleges égitesteknek nincs mágneses terük.
+- A12: a közeg tehetetlensége a rugalmas energiájából jön, ezért a fény és a gravitációs hullám sebessége pontosan azonos.
+- A13: a térkvantum forgása ħ egységekben változik. Ebből E = hf következik: az adagosság nem a fényé, hanem a téré. Ez a 2019-es alapötlet („a fény kvantumról kvantumra ugrál”) pontosított változata.
+- A vákuumenergia nem gravitál, mert egyenletes, és nem sűrít.
+- A vöröseltolódásnál a fény energiája nem vész el: munkát végez a növekvő kvantumokon.
+- Új nyitott kérdés: miért stabilak a természeti állandók, ha a kvantumok nőnek, az anyag pedig nem.
+- Új jóslat: mágneses monopólusoknak létezniük kell.
+
 ## Ami kiesett vagy módosult
 
 | Állítás | Változat | Mi történt vele |
@@ -92,9 +104,11 @@ Az első teljes számszerű ellenőrzés. Fő eredmények:
 | A gravitáció idővel gyengül | 2025.06 | kiesett: a gravitáció csak a méretarányoktól függ, a holdi lézeres mérések is kizárják |
 | Átlátszósági küszöb a mai 2,7 K-nél | 2025.06 | módosult: a küszöb kb. 3000 K |
 | Fény „a jövőből” | 2025.12 | kiesett: sérti az okságot |
-| Mágneses–gravitációs csatolás | 2025.12 | nyitott: nincs számszerű jóslat, a mért korlátok szigorúak |
+| Mágneses–gravitációs csatolás | 2025.12 | kiesett: A11 szerint a forgás nem kelt mágneses teret, ez egyezik a mérésekkel |
 | Az univerzum egyenletes növekedése (ℓ ∝ t) | 2026.06 | kiesett: a szupernóvák kizárják (Δχ² = 104) |
 | A gyorsulás globális időskála-sodródásból | 2026.06 | kiesett: a látszólagos kitevő mindig 1 alatt marad |
 | Az anyag a kvantumoktól független, kiszorító szubsztancia | 2026.12.15 | módosult: az anyag a közeg csomója (A10) |
 | Kvantumok közötti „rések” | animáció, 2026.12.14 | javítva: a kvantumok hézagmentesek |
 | Gravitáció pusztán a méretgradiensből | 2025.06 | pontosítva: az esést a gerjesztés-átadás ütemének gradiense okozza |
+| A fény a kvantumok belsején át terjedő gerjesztés (A7) | 2026.12.15 | módosult: a fény a kvantumok saját elfordulásának hulláma |
+| A fény adagossága a tér diszkrétségéből | dátum nélkül | pontosítva: a kvantumok forgásának diszkrétségéből (A13), a puszta rácsosság nem elég |

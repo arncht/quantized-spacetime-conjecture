@@ -46,6 +46,16 @@ T={
 'Anyagmentes tér (Vákuum II)':'Empty space (Vacuum II)','Fekete lyuk':'Black hole','Forgó test':'Rotating body',
 'Fény egy test mellett':'Light passing a body','Gravitációs hullám':'Gravitational wave','Kozmikus tágulás':'Cosmic expansion',
 'Miért esik a kő':'Why a stone falls','Nyugalomban lévő test':'Body at rest','Távoli jövő':'Far future',
+'nyíródás → gravitációs hullám (spin-2)':'shear → gravitational wave (spin 2)',
+'a kvantumok alakja változik':'the shape of the quanta changes',
+'elfordulás → fény (spin-1)':'rotation → light (spin 1)',
+'alakjuk marad, csak elfordulnak':'they keep their shape and only rotate',
+'töltés körül: a kvantumok egyenletesen forognak':'around a charge: the quanta rotate steadily',
+'→ elektromos tér (E ∝ forgási sebesség)':'→ electric field (E ∝ rotation rate)',
+'áram körül: az elfordulás helyről helyre változik':'around a current: the rotation varies from place to place',
+'→ örvény = mágneses tér (B ∝ rot φ)':'→ vortex = magnetic field (B ∝ curl φ)',
+'Forgásegység ħ  →  a fény adagokban jön: E = hf':'Unit of rotation ħ  →  light comes in portions: E = hf',
+'Fény és elektromágnesesség':'Light and electromagnetism',
 }
 os.makedirs(DST,exist_ok=True)
 for f in glob.glob(os.path.join(SRC,'*.svg')):

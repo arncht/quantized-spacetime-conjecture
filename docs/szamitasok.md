@@ -56,7 +56,7 @@ Schwarzschild-leírásban a sugárirányú sebesség c·(1 − r_s/r), az érint
 | Neutroncsillag felszíne | ~0,66 c | ~0,81 c |
 | Fotongömb (1,5 r_s) | 0,33 c | 0,58 c |
 
-Rács-diszperzió:
+Rács-diszperzió (a fényre és a gravitációs hullámra ugyanez érvényes, lásd 9.7):
 
 $$v_g\approx c\left(1-\frac{(k\ell)^2}{8}\right)$$
 
@@ -92,6 +92,12 @@ Sugárzásszerű kvantumra (U = aT⁴V, P = U/3V):
 $$dU=-P\,dV\;\Rightarrow\;T\,V^{1/3}=\text{állandó}\;\Rightarrow\;T\propto\frac{1}{\ell}$$
 
 Ha a kvantumok hője gravitál, a korai univerzumban extra sugárzásként jelenne meg. N_eff = 2,99 ± 0,17 alapján (ΔN_eff < 0,3) a kvantumok hőenergiája legfeljebb a fotonokénak kb. 7%-a lehet.
+
+**Hova megy a fény energiája a vöröseltolódásnál?** Egy foton energiája E = hc/λ, és λ a kvantumokkal együtt nyúlik (λ ∝ ℓ), ezért E ∝ 1/ℓ. A standard kozmológiában az elveszett energia kérdése kényes, mert a táguló téridőben nincs globális energiamegmaradás. A QSC-ben van válasz: a fénygáz nyomást gyakorol a kvantumokra (P = U/3V), és munkát végez rajtuk, miközben nőnek:
+
+$$dU_{	ext{fény}}=-P\,dV\;\Rightarrow\;U_{	ext{fény}}\propto V^{-1/3}\proptorac{1}{\ell}$$
+
+Ez pontosan a mért vöröseltolódás és a háttérsugárzás T ∝ 1/ℓ hűlése. Az energia tehát nem vész el, hanem a kvantumok növekedésébe megy át. Ugyanez a törvény adja az ℓ ∝ 1/T szabályt (A6) is.
 
 ## 5. Kozmológia
 
@@ -195,7 +201,7 @@ $$T_{\text{kvantum}}<T_{\text{fekete lyuk}}<\sim8\cdot10^{21}\times T_{\text{kva
 
 ## 8. Sötét anyag
 
-**(A) Töltés nélküli csomók.** A közönséges (barionos) anyag mennyiségét a könnyű elemek aránya és a háttérsugárzás egymástól függetlenül kb. 5%-ra rögzíti, a sötét anyag kb. 27% (arány ≈ 5,4). A sötét anyag ezért nem lehet szabad proton, elektron vagy kvark. A kvarkok az első kb. 10 μs után protonokká és neutronokká álltak össze. Töltés nélküli, elég nehéz csomók a háttérsugárzás előtt is léteztek, nem hatnak kölcsön a fénnyel, és stabilak.
+**(A) Töltés nélküli csomók.** A közönséges (barionos) anyag mennyiségét a könnyű elemek aránya és a háttérsugárzás egymástól függetlenül kb. 5%-ra rögzíti, a sötét anyag kb. 27% (arány ≈ 5,4). A sötét anyag ezért nem lehet szabad proton, elektron vagy kvark. A kvarkok az első kb. 10 μs után protonokká és neutronokká álltak össze. Töltés nélküli, elég nehéz csomók a háttérsugárzás előtt is léteztek, nincs bennük csavarodás, ezért nem hatnak kölcsön a fénnyel, és stabilak.
 
 **(B) Kvantumméret-hatás.** A galaxisok forgási görbéiben megfigyelt gyorsulási küszöb:
 
@@ -205,6 +211,103 @@ $$a_0\approx1{,}2\cdot10^{-10}\ \text{m/s}^2,\qquad \frac{cH_0}{2\pi}=\frac{3\cd
 
 **Kizárt jelölt: csillag eredetű fekete lyukak.** A mikrolencsézési mérések a legtöbb tömegtartományban kizárják; tudtommal csak a kisbolygó-tömegű (kb. 10¹⁴–10¹⁹ kg-os) ősi fekete lyukak ablaka nyitott.
 
+## 9. Fény és elektromágnesesség
+
+A fény és a gravitációs hullám ugyanannak a közegnek két rezgési módja: a gravitációs hullám a kvantumok **nyíródásának**, a fény a kvantumok **saját elfordulásának** hulláma. A számítások a [`scripts/elektromagnesesseg.py`](../scripts/elektromagnesesseg.py) programmal ellenőrizhetők.
+
+### 9.1 A közeg
+
+Minden kvantumnak két szabadsági foka van: elmozdulás (**u**) és saját elfordulás (**φ**). Ez a mikropoláris (Cosserat-féle) rugalmas közeg. Izotróp esetben az energiasűrűség:
+
+$$W=\mu\,\varepsilon_{ij}\varepsilon_{ij}+\frac{\lambda}{2}(\operatorname{tr}\varepsilon)^2+\kappa\left|\tfrac12\nabla\times\mathbf u-\boldsymbol\varphi\right|^2+\frac{\gamma}{2}\left|\nabla\times\boldsymbol\varphi\right|^2$$
+
+A mozgási energia ½ρ·u̇² + ½ρj·φ̇², ahol j a kvantum forgási tehetetlensége (nagyjából ℓ²/10). A κ tag azt méri, mennyire fordul el a kvantum a környezete együttes forgásához képest.
+
+### 9.2 Két keresztirányú hullám
+
+A keresztirányú hullámok diszperziós egyenlete:
+
+$$\left[(\mu+\kappa)k^2-\rho\omega^2\right]\left[\gamma k^2+2\kappa-\rho j\omega^2\right]-\kappa^2k^2=0$$
+
+| Ág | k → 0 | κ = 0 esetén | Polarizáció | Megfelel |
+| --- | --- | --- | --- | --- |
+| Nyírási | ω² ≈ (μ + κ/2)k²/ρ | ω = k√(μ/ρ) | két tenzor-mód, 45°-ra (spin-2) | gravitációs hullám |
+| Forgási | ω² → 2κ/(ρj) | ω = k√(γ/(ρj)) | két vektor-mód, 90°-ra (spin-1) | fény |
+
+A polarizációk száma és típusa magától adódik, nem kell külön feltenni.
+
+### 9.3 A11: a kvantumok súrlódás nélkül forognak
+
+Ha κ ≠ 0, a forgási ágnak k = 0-nál frekvenciarése van, vagyis a fotonnak tömege lenne: m_γc² = ħ√(2κ/(ρj)). A mért korlát m_γ < 10⁻¹⁸ eV, ebből:
+
+$$\frac{\kappa}{\rho j}<1{,}2\cdot10^{-6}\ \text{s}^{-2}$$
+
+A kvantum saját forgási skálájához (c²/ℓ²) képest ez legfeljebb 2·10⁻⁷⁴ (ℓ = 4·10⁻²⁶ m), illetve 3·10⁻⁹³ (Planck-hossz). A csatolás tehát pontosan nulla, ezt szimmetriának kell biztosítania: a kvantum energiája nem függhet az elfordulásától, csak attól, ahogy a szomszédaihoz képest örvényszerűen csavarodik. Ez az elektromágnesesség **mértékszimmetriája**.
+
+Ugyanez a feltétel magyarázza, hogy a forgó, semleges égitesteknek nincs saját mágneses terük. A forgó test a kvantumok együttes elfordulását (½∇×**u**, frame dragging) kelti, és κ = 0 mellett ez nem forgatja meg a kvantumok saját elfordulását (**φ**).
+
+### 9.4 A Maxwell-egyenletek
+
+κ = 0 mellett a forgási rész Lagrange-függvénye:
+
+$$L=\tfrac12\rho j\,\dot{\boldsymbol\varphi}^2-\tfrac12\gamma\,(\nabla\times\boldsymbol\varphi)^2$$
+
+Ez pontosan az elektromágneses tér ½(ε₀E² − B²/μ₀) Lagrange-függvénye, ha
+
+$$\mathbf E\propto-\dot{\boldsymbol\varphi},\qquad \mathbf B\propto\nabla\times\boldsymbol\varphi$$
+
+Ebből ∇·**B** = 0 és ∇×**E** = −∂**B**/∂t azonosan teljesül, a mozgásegyenlet pedig ∇×**B** = (1/c²)∂**E**/∂t. A Gauss-törvény forrásai a csomók (A10). Ez MacCullagh 1839-es „forgásra rugalmas éter” eredménye, a térkvantumokra alkalmazva.
+
+Szemléletesen: egy töltés körül a kvantumok egyenletesen forognak (elektromos tér), a mágneses tér pedig ott van, ahol ez a forgás örvényt alkot.
+
+### 9.5 A12: egyforma sebesség
+
+$$c_{\text{GW}}^2=\frac{\mu}{\rho},\qquad c_{\text{fény}}^2=\frac{\gamma}{\rho j}$$
+
+A GW170817 szerint a kettő 10⁻¹⁵-en belül egyenlő. Ez akkor teljesül magától, ha **a közeg tehetetlensége a saját rugalmas energiájából jön**: ρ = μ/c² és ρj = γ/c². Ekkor:
+
+- mindkét sebesség pontosan c,
+- ℓ kiesik, így a kvantumok növekedése nem változtatja meg a fénysebességet,
+- sűrített térben mindkét hullám ugyanúgy lassul és hajlik (azonos Shapiro-késés).
+
+### 9.6 A13: E = hf
+
+A diszkrét tér önmagában nem ad adagos energiát: egy klasszikus rácson a rezgések amplitúdója folytonos. A kvantumok forgásának diszkrétsége viszont igen. Körkörösen poláros hullámnál a klasszikus elektrodinamikában
+
+$$\frac{\text{energia}}{\text{perdület}}=\omega$$
+
+Ha a térkvantum forgása (perdülete) csak ħ egységekben változhat, akkor egy adag energiája
+
+$$E=\hbar\omega=hf$$
+
+Ez a Planck–Einstein-összefüggés, és a foton spinje ħ. Az egyfoton-kísérletekben (Grangier–Roger–Aspect, 1986) egy adagot csak egyetlen detektor (csomó) nyelhet el, ezért soha nem kattan egyszerre két detektor. A Planck-állandó jelentése a QSC-ben: **egy térkvantum legkisebb forgásegysége.**
+
+### 9.7 Következmények
+
+1. **Mágneses monopólusok.** Az elfordulás szög, 360° után visszatér önmagába. Az ilyen „körbeérő” mezőkben a töltésnek kvantáltnak kell lennie (Dirac-feltétel: e·g = n·h), és léteznie kell magányos mágneses pólusnak (Polyakov). A QSC-ben ez egy csavarodási csomó. Eddig nem találták (MoEDAL, IceCube), tehát nehéz és ritka lehet.
+2. **Közös rácskorrekció.** A fény és a gravitációs hullám ugyanazon a rácson fut: v ≈ c(1 − (kℓ)²/8), ugyanazzal az ℓ-lel, és csak páros hatványokban. Lineáris (első rendű) sebességfüggés nincs.
+
+## 10. Vákuumenergia
+
+A kvantumtérelmélet szerint a vákuum energiasűrűsége Planck-hosszú levágással ~ħc/ℓ_P⁴ ≈ 5·10¹¹³ J/m³. A mért sötétenergia-sűrűség ~5·10⁻¹⁰ J/m³, az eltérés ~10¹²³-szoros. Ez a fizika legnagyobb ismert ellentmondása.
+
+A QSC-ben a gravitáció a kvantumok összenyomódásának *különbségét* követi (A4). Az egyenletes vákuumenergia mindenhol egyforma, ezért nem sűrít semmit, és nem gravitál. Hasonló gondolat a mainstreamben is megjelent (unimoduláris gravitáció). Következmény: a gyorsuló tágulást nem a vákuumenergia okozza, hanem a falak és üregek eltérő óraüteme (5. fejezet).
+
+## 11. A mikro- és makrovilág határa
+
+Egy m tömegű részecske a saját kvantumos méretén (Compton-hullámhossz, ħ/mc) ennyire sűríti a kvantumokat:
+
+$$\delta u=\frac{2Gm}{c^2}\cdot\frac{mc}{\hbar}=2\left(\frac{m}{m_P}\right)^2,\qquad m_P=\sqrt{\frac{\hbar c}{G}}\approx2{,}18\cdot10^{-8}\ \text{kg}$$
+
+| Objektum | 2(m/m_P)² |
+| --- | --- |
+| Elektron | 3,5·10⁻⁴⁵ |
+| Proton | 1,2·10⁻³⁸ |
+| Nagy molekula (25 000 u) | 7·10⁻³⁰ |
+| Planck-tömeg (~22 µg) | 2 |
+
+Kis tömegnél a sűrítés észrevehetetlen, a hullámszerű viselkedés uralkodik. A Planck-tömeg felett a test Compton-hullámhossza kisebb egyetlen (Planck-méretű) kvantumnál, így a hullámtermészete nem jelenhet meg a rácson, és csak a sűrítés (gravitáció) számít. A QSC tehát ugyanazt a határt adja, amelyet a mai fizika ismer.
+
 ## Ellenőrizendő mérési értékek
 
-Az alábbiakat emlékezetből adtam meg, publikálás előtt forrásból ellenőrizni kell: Cassini γ, Gravity Probe B, GW170817, GW170814 polarizáció, Hulse–Taylor-pulzár, MICROSCOPE, N_eff (Planck), GRB 090510, Timescape-képletek, Super-Kamiokande protonélettartam, ALPHA-g, a₀ (MOND-gyorsulás), az ősi fekete lyukak engedélyezett tömegablaka.
+Az alábbiakat emlékezetből adtam meg, publikálás előtt forrásból ellenőrizni kell: Cassini γ, Gravity Probe B, GW170817, GW170814 polarizáció, Hulse–Taylor-pulzár, MICROSCOPE, N_eff (Planck), GRB 090510, Timescape-képletek, Super-Kamiokande protonélettartam, ALPHA-g, a₀ (MOND-gyorsulás), az ősi fekete lyukak engedélyezett tömegablaka, a finomszerkezeti állandó és G időbeli állandóságának korlátai, a foton tömeghatára (10⁻¹⁸ eV), MacCullagh (1839), Grangier–Roger–Aspect (1986), a vákuumenergia-becslés.

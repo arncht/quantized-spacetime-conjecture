@@ -28,7 +28,8 @@ A projekt nem egy kész fizikai elmélet, hanem e gondolat mentén végzett nyí
 
 - A QSC a Naprendszer összes gravitációs tesztjét pontosan visszaadja: a Merkúr perihéliumát (42,98″/évszázad), a fényelhajlást (1,751″) és a Shapiro-késést.
 - A gyorsuló tágulásra sötét energia nélkül ad magyarázatot: az anyagban gazdag régiókban (falak) lassabbak az órák, mint az üregekben. A 1580 Pantheon+ szupernóván ez Δχ² = 6,3-mal marad el a standard modelltől.
-- Hét új, a standard modellben nem szereplő jóslatot ad, és egyik számítás sem ütközik mért értékkel.
+- A fény és a gravitációs hullám ugyanannak a közegnek két rezgési módja. A kvantumok forgásából a Maxwell-egyenletek és az E = hf összefüggés is levezethető.
+- Több új, a standard modellben nem szereplő jóslatot ad, és egyik számítás sem ütközik mért értékkel.
 
 ## Mit jelent itt a kvantum?
 
@@ -46,10 +47,13 @@ A kvantáltság tehát a tér szerkezetére vonatkozik, nem kvantummechanikai el
 | A4 | A gravitáció csak az összenyomódásból ered: minden, ami a kvantumokon halad, a deformációt követi. |
 | A5 | A fundamentális idő a gerjesztés-átadás üteme. Ez az összenyomott kvantumokban lassabb. |
 | A6 | A kvantumok mérete fordítottan arányos a hőmérsékletükkel, és a hőjüket a növekedésükre fordítják. |
-| A7 | A fény a kvantumok belsején át, irányfüggetlenül terjedő gerjesztés. |
+| A7 | A fény a kvantumok saját elfordulásának hulláma; a gravitációs hullám a nyíródásuké. |
 | A8 | A gravitációs hullám a deformáció továbbterjedése; a forgó test nyírja és csavarja a kvantumokat. |
 | A9 | Az anyagi struktúrák nem követik a kvantumok növekedését. |
 | A10 | Az anyag a kvantumközeg stabil, összenyomott és elcsavart **csomója**. |
+| A11 | A kvantumok súrlódás nélkül foroghatnak: energiájuk csak a forgás örvényességétől függ, magától az elfordulástól nem. |
+| A12 | A közeg tehetetlensége a saját rugalmas energiájából jön (ρ = μ/c²). |
+| A13 | A térkvantum forgása (perdülete) csak ħ egységekben változhat. |
 
 A kvantumok pontos alakja, abszolút mérete és rugalmassági állandói szándékosan nyitottak. Az ábrák szemléltetések, nem a kvantumok valódi geometriái.
 
@@ -127,11 +131,26 @@ Az antianyag a tükörképi csavarodású csomó. Ha a kettő találkozik, kiold
 
 A kvantumok tovább nőnek, az anyag belül kicsi kvantumokból álló sziget marad. Egy rácson csak a kvantumméretnél hosszabb hullám terjedhet, ezért sorban elnémul a gamma-, röntgen-, látható és rádiósugárzás. A tér saját hősugárzása viszont mindig terjed. A fekete lyukak párolgása is leállhat, mielőtt elfogynának.
 
+### 12. Fény és elektromágnesesség
+
+![Fény és elektromágnesesség](abrak/12-elektromagnesesseg.svg)
+
+
+A kvantumok kétféleképpen változhatnak: nyíródhatnak és elfordulhatnak. A nyíródás hulláma a gravitációs hullám (spin-2), az elfordulásé a fény (spin-1). A forgási részből pontosan a Maxwell-egyenletek jönnek ki: az elektromos tér a kvantumok forgási sebessége, a mágneses tér a forgás örvényessége.
+
+$$\mathbf E\propto-\dot{\boldsymbol\varphi},\qquad \mathbf B\propto\nabla\times\boldsymbol\varphi$$
+
+- Mivel a kvantumok súrlódás nélkül forognak (A11), a foton tömege nulla, és a forgó semleges égitesteknek nincs mágneses terük.
+- Mivel a tehetetlenség a rugalmas energiából jön (A12), a fény és a gravitációs hullám pontosan ugyanolyan gyors.
+- Mivel a forgás ħ adagokban változik (A13), a fény energiája is adagos: E = hf. Az adagosság tehát a tér tulajdonsága, nem a fényé, és a Planck-állandó egy térkvantum legkisebb forgásegysége.
+
+Részletek: [`docs/szamitasok.md`, 9. fejezet](docs/szamitasok.md#9-fény-és-elektromágnesesség).
+
 ## Sötét anyag: két lehetséges magyarázat
 
 A QSC két magyarázatot enged meg. A mérések dönthetnek közöttük, és az is lehet, hogy mindkettő igaz.
 
-**(A) Töltés nélküli elemi csomók.** A sötét anyag a kvantumtér legegyszerűbb, töltés nélküli csomóiból áll: a hidrogénnél is elemibb építőkövekből, amelyek töltés híján nem vehettek részt a hidrogén és a többi atom kialakulásában. Gravitálnak, mert összenyomják a teret, de a fénnyel nem hatnak kölcsön, és egymáson áthaladhatnak. Elég nehéznek (lassúnak) kell lenniük ahhoz, hogy a galaxisok kialakulhassanak. Ezek nem a közönséges anyag (protonok, elektronok) elmaradt darabjai: azok mennyiségét a könnyű elemek aránya és a háttérsugárzás kb. 5%-ra rögzíti, a sötét anyag pedig kb. 27%.
+**(A) Töltés nélküli elemi csomók.** A sötét anyag a kvantumtér legegyszerűbb, töltés nélküli csomóiból áll: a hidrogénnél is elemibb építőkövekből, amelyek töltés híján nem vehettek részt a hidrogén és a többi atom kialakulásában. Gravitálnak, mert összenyomják a teret, de nincs bennük csavarodás, ezért a fénnyel (a kvantumok forgási hullámával) nem hatnak kölcsön, és egymáson áthaladhatnak. Elég nehéznek (lassúnak) kell lenniük ahhoz, hogy a galaxisok kialakulhassanak. Ezek nem a közönséges anyag (protonok, elektronok) elmaradt darabjai: azok mennyiségét a könnyű elemek aránya és a háttérsugárzás kb. 5%-ra rögzíti, a sötét anyag pedig kb. 27%.
 
 **(B) Kvantumméret-hatás.** Nincs külön sötét anyag: a galaxisok szélén, ahol az összenyomódás már nagyon gyenge, a kvantumok kozmikus növekedése összemérhetővé válik vele, és ez kívülről többletgravitációnak látszik. A galaxisok forgásában megfigyelt gyorsulási küszöb (a₀ ≈ 1,2·10⁻¹⁰ m/s²) szinte pontosan megegyezik a tágulásból képzett értékkel:
 
@@ -159,6 +178,27 @@ timeline
     ~750 milliárd év : A látható fény elnémul (legkorábban)
 ```
 
+## Mit magyaráz meg?
+
+A mai fizikában az alábbiak közül sok külön alapfeltevés. A QSC-ben mind ugyanannak a közegnek a következménye:
+
+| Jelenség | A QSC magyarázata | Alaptétel |
+| --- | --- | --- |
+| Newton-féle vonzás és a Naprendszer relativisztikus tesztjei | a gerjesztés-átadás lassul az összenyomott kvantumokban | A4, A5 |
+| Minden test egyformán esik | minden anyag ugyanannak a közegnek a csomója | A10 |
+| A háttérsugárzás hűlése | a kvantumok hőjüket a növekedésükre fordítják | A6 |
+| Hova megy a fény energiája a vöröseltolódásnál | a fény munkát végez a növekvő kvantumokon: az energia nem vész el, a növekedésükbe megy | A6 |
+| Gyorsuló tágulás sötét energia nélkül | a falakban lassabb az óra, mint az üregekben | A5, A9 |
+| A vákuumenergia nem gravitál | egyenletes, ezért nem sűrít | A4 |
+| A gravitációs hullámnak csak két polarizációja van | a közeg dinamikusan összenyomhatatlan | A8 |
+| Fény és gravitációs hullám: spin-1 és spin-2 | elfordulás, illetve nyíródás | A7 |
+| Maxwell-egyenletek | a kvantumok forgási hulláma | A7, A11 |
+| A foton tömege nulla, a forgó bolygóknak nincs saját mágneses terük | a kvantumok súrlódás nélkül forognak | A11 |
+| A fény és a gravitációs hullám pontosan egyforma gyors | a tehetetlenség a rugalmas energiából jön | A12 |
+| A fény adagokban jön (E = hf) | a kvantumok forgása ħ egységekben változik | A13 |
+| A töltés egész szám | a csavarodások száma egész | A10 |
+| Fekete lyuk információvesztés nélkül | a horizontot semmi nem lépi át | A1, A5 |
+
 ## Jóslatok és mérések
 
 | Mennyiség | QSC jóslata | Standard / mért | Viszony |
@@ -168,8 +208,14 @@ timeline
 | Shapiro-késés (γ) | 1 | 1 ± 2·10⁻⁵ | egyezik |
 | Geodetikus precesszió (Gravity Probe B) | 6606 mas/év | 6602 ± 18 | egyezik |
 | Frame dragging (Gravity Probe B) | ~39 mas/év | 37,2 ± 7,2 | egyezik, feltétellel |
-| Gravitációs hullám sebessége | c | c (10⁻¹⁵) | egyezik, feltétellel |
+| Gravitációs hullám sebessége | c (A12) | c (10⁻¹⁵) | egyezik |
 | Gravitációs hullám polarizációja | csak + és × | csak + és × | egyezik, feltétellel |
+| A fény és a gravitációs hullám sebessége | pontosan azonos (A12) | 10⁻¹⁵-en belül azonos | egyezik |
+| Foton tömege | 0 (A11) | < 10⁻¹⁸ eV | egyezik |
+| Forgó semleges égitest saját mágneses tere | nincs (A11) | nincs | egyezik |
+| Fényadag energiája | E = ħω (A13) | E = hf | egyezik |
+| Vákuumenergia gravitációs hatása | nincs (egyenletes, nem sűrít) | ~10¹²³-szor kisebb a jósoltnál | egyezik |
+| Mágneses monopólus | léteznie kell | nem találták | tesztelhető |
 | Háttérsugárzás hűlése | T ∝ (1+z) | T ∝ (1+z) | egyezik |
 | Az univerzum kora (falakban) | 13–15 milliárd év | 13,8 milliárd év | egyezik |
 | Az univerzum kora (tér átlaga) | 17–19 milliárd év | egyetlen kor | új jóslat |
@@ -188,24 +234,29 @@ A mért értékek egy részét forrásból még ellenőrizni kell; lásd a [`doc
 3. **A Hubble-állandó a látóirány környezetétől függ**: ahol a fény több üregen halad át, gyorsabbnak tűnik a tágulás.
 4. **Gravitációshullám-visszhangok** fekete lyukak összeolvadása után, ha a kvantumoknak van legkisebb mérete (LIGO–Virgo–KAGRA nyílt adatok).
 5. **Nincs ősi gravitációshullám-háttér** a kvantumok megjelenése előtti korból.
-6. **Rácsszerkezet extrém energián**: a legnagyobb energiájú gamma-fotonok kissé késhetnek (LHAASO, CTA).
+6. **Rácsszerkezet extrém energián**: a legnagyobb energiájú gamma-fotonok kissé késhetnek, a késés az energia négyzetével nő (LHAASO, CTA).
 7. **A frame dragging aránya** eltérhet a GR-től, ha a nyírási és az összenyomási csatolás független (LARES-2).
 8. **A sötét anyag részecskéi** (A változat) csak a stabil csomótípusoknak megfelelő tömegűek lehetnek (XENONnT, LZ).
 9. **A galaxisok gyorsulási küszöbe** (B változat) a tágulási ütemhez kötött: a₀ ≈ cH₀/2π, és ha H₀ korszakonként más volt, a távoli galaxisokban más a küszöb is.
+10. **Mágneses monopólusoknak létezniük kell**, mert a kvantumok elfordulása „körbeérő” szög (MoEDAL, IceCube).
+11. **A fény és a gravitációs hullám rácskorrekciója közös**: ugyanazzal az ℓ-lel, csak négyzetes (és magasabb páros) tagokban, lineáris tag nélkül.
 
 ## Nyitott kérdések
 
 - Mi hozza létre az összenyomódás 1/r-es lecsengését? A közönséges rugalmas kiszorítás ezt nem adja meg; egy, a tömeggel arányos állandósult energiacsere igen.
 - Levezethető-e a falak és üregek közötti kb. 35%-os óraütem-különbség?
+- Miért stabilak a természeti állandók? A kvantumok nőnek, az anyag nem (A9), mégis a finomszerkezeti állandó a kvazárok és az Oklo-reaktor alapján legalább milliomodnyi pontossággal, G pedig évi kb. 10⁻¹²-nél kisebb eltéréssel állandó. Erre magyarázat kell, például hogy az anyag mindig a helyi kvantumokhoz méri magát.
 - Milyen csomótípusok stabilak, és megfelelnek-e a mért részecskecsaládoknak?
+- Miért éppen ħ a térkvantumok forgásegysége, és miért ugyanaz minden részecskére? Levezethető-e a töltés kvantáltsága a csomók topológiájából?
 - Levezethető-e a sötét és a közönséges anyag 5,4-es aránya a csomók keletkezéséből, illetve az a₀ ≈ cH₀/2π gyorsulási küszöb a kvantumok növekedéséből?
 
 ## Reprodukálás
 
 ```bash
-pip install mpmath numpy scipy pandas
+pip install mpmath numpy scipy pandas sympy
 python scripts/gravitacio.py          # Merkúr-perihélium és fényelhajlás
 python scripts/szupernova.py <út>     # Pantheon+ illesztések (lásd scripts/README.md)
+python scripts/elektromagnesesseg.py  # fény mint forgási hullám, Maxwell, E = hf
 python scripts/abrak.py               # az ábrák újragenerálása
 python scripts/abrak_en.py            # az ábrák angol változata
 ```
@@ -216,6 +267,7 @@ A sejtés célja nem a szerző igazolása, hanem az, hogy kiderüljön: igaz-e. 
 
 - a jóslatok összevetése valódi adatokkal (visszhangkeresés, a Hubble-állandó környezetfüggése);
 - az 1/r-es összenyomódás és a csomótípusok matematikai kidolgozása;
+- a töltés kvantáltságának és a ħ forgásegységnek a levezetése a csomók topológiájából;
 - hibák jelzése a számításokban.
 
 Észrevételeket, cáfolatokat és javításokat issue-ként vagy pull requestként lehet beküldeni.

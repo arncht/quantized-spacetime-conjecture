@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you refer to this work, please cite it as below."
 title: "Quantized Spacetime Conjecture (QSC)"
-abstract: "A conjecture that space is a gap-free medium of elastic, deformable quanta, from which gravity, light, matter and cosmic expansion follow. Includes figures, reproducible calculations and testable predictions. Not a finished theory: an open investigation. Hungarian title: Kvantált téridő-sejtés."
+abstract: "A conjecture that space is a gap-free medium of elastic, deformable quanta, from which gravity, light and electromagnetism, matter and cosmic expansion follow. Includes figures, reproducible calculations and testable predictions. Not a finished theory: an open investigation. Hungarian title: Kvantált téridő-sejtés."
 authors:
   - family-names: Lovas
     given-names: Arnold
-version: "0.1"
-date-released: 2026-12-15
+version: "0.2"
+date-released: 2026-12-16
 doi: 10.5281/zenodo.25231906
 license: CC-BY-4.0
 repository-code: "https://github.com/arncht/quantized-spacetime-conjecture"
@@ -15,3 +15,4 @@ keywords:
   - gravity
   - cosmology
   - conjecture
+  - electromagnetism

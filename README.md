@@ -28,7 +28,8 @@ The project is not a finished physical theory but an open, continuously evolving
 
 - QSC reproduces all Solar System tests of gravity exactly: Mercury's perihelion advance (42.98″/century), light deflection (1.751″) and the Shapiro delay.
 - It explains the accelerating expansion without dark energy: clocks run slower in matter-rich regions (walls) than in voids. On 1580 Pantheon+ supernovae this falls short of the standard model by only Δχ² = 6.3.
-- It makes seven new predictions not contained in the standard model, and no calculation conflicts with a measured value.
+- Light and gravitational waves are two vibration modes of the same medium. Maxwell's equations and the relation E = hf can both be derived from the rotation of the quanta.
+- It makes several new predictions not contained in the standard model, and no calculation conflicts with a measured value.
 
 ## What does "quantum" mean here?
 
@@ -46,10 +47,13 @@ Quantization therefore refers to the structure of space, not to a quantum-mechan
 | A4 | Gravity arises only from this compression: everything moving through the quanta follows the deformation. |
 | A5 | Fundamental time is the rate of excitation transfer, which is slower in compressed quanta. |
 | A6 | The size of the quanta is inversely proportional to their temperature, and they spend their heat on growing. |
-| A7 | Light is an excitation travelling through the interior of the quanta, with no preferred direction. |
+| A7 | Light is a wave of the quanta's own rotation; a gravitational wave is a wave of their shear. |
 | A8 | A gravitational wave is a propagating deformation; a rotating body shears and twists the quanta. |
 | A9 | Material structures do not follow the growth of the quanta. |
 | A10 | Matter is a stable, compressed and twisted **knot** of the quantum medium. |
+| A11 | The quanta can rotate without friction: their energy depends only on the vorticity of the rotation, not on the rotation itself. |
+| A12 | The inertia of the medium comes from its own elastic energy (ρ = μ/c²). |
+| A13 | The rotation (angular momentum) of a space quantum can only change in units of ħ. |
 
 The exact shape, absolute size and elastic constants of the quanta are deliberately left open. The figures are illustrations, not the true geometry of the quanta.
 
@@ -127,11 +131,26 @@ Antimatter is the mirror-twisted knot. When the two meet they untie each other, 
 
 The quanta keep growing, while matter remains an island of small quanta. Only waves longer than the quantum size can travel through a lattice, so gamma, X-ray, visible and radio radiation fall silent in turn. Space's own thermal radiation, however, always propagates. Black-hole evaporation may stop before the hole is gone.
 
+### 12. Light and electromagnetism
+
+![Light and electromagnetism](abrak/en/12-elektromagnesesseg.svg)
+
+
+The quanta can change in two ways: they can shear and they can rotate. The wave of shear is the gravitational wave (spin 2), the wave of rotation is light (spin 1). Exactly Maxwell's equations follow from the rotational part: the electric field is the rotation rate of the quanta, the magnetic field is the vorticity of the rotation.
+
+$$\mathbf E\propto-\dot{\boldsymbol\varphi},\qquad \mathbf B\propto\nabla\times\boldsymbol\varphi$$
+
+- Because the quanta rotate without friction (A11), the photon is massless, and rotating neutral bodies have no magnetic field.
+- Because inertia comes from elastic energy (A12), light and gravitational waves travel at exactly the same speed.
+- Because rotation changes in portions of ħ (A13), the energy of light also comes in portions: E = hf. The portions are a property of space, not of light, and Planck's constant is the smallest unit of rotation of a space quantum.
+
+Details: [`docs/en/calculations.md`, section 9](docs/en/calculations.md#9-light-and-electromagnetism).
+
 ## Dark matter: two possible explanations
 
 QSC allows two explanations. Measurements can decide between them, and both might be true.
 
-**(A) Uncharged elementary knots.** Dark matter consists of the simplest uncharged knots of the quantum medium: building blocks more elementary than hydrogen, which, having no charge, could not take part in forming hydrogen and other atoms. They gravitate because they compress space, but they do not interact with light and can pass through each other. They must be heavy (slow) enough for galaxies to form. They are not leftover pieces of ordinary matter (protons, electrons): the amount of those is fixed at about 5% by the light-element abundances and the background radiation, while dark matter is about 27%.
+**(A) Uncharged elementary knots.** Dark matter consists of the simplest uncharged knots of the quantum medium: building blocks more elementary than hydrogen, which, having no charge, could not take part in forming hydrogen and other atoms. They gravitate because they compress space, but they carry no twist, so they do not interact with light (the rotation wave of the quanta) and can pass through each other. They must be heavy (slow) enough for galaxies to form. They are not leftover pieces of ordinary matter (protons, electrons): the amount of those is fixed at about 5% by the light-element abundances and the background radiation, while dark matter is about 27%.
 
 **(B) Quantum-size effect.** There is no separate dark matter: at the edges of galaxies, where compression is very weak, the cosmic growth of the quanta becomes comparable to it, and from outside this looks like extra gravity. The acceleration threshold seen in galaxy rotation (a₀ ≈ 1.2·10⁻¹⁰ m/s²) almost exactly matches the value built from the expansion rate:
 
@@ -159,6 +178,27 @@ timeline
     ~750 billion years : Visible light falls silent (earliest)
 ```
 
+## What does it explain?
+
+In today's physics many of the following are separate assumptions. In QSC they all follow from the same medium:
+
+| Phenomenon | QSC explanation | Assumption |
+| --- | --- | --- |
+| Newtonian attraction and the relativistic Solar System tests | excitation transfer slows down in compressed quanta | A4, A5 |
+| All bodies fall the same way | all matter is a knot of the same medium | A10 |
+| Cooling of the background radiation | the quanta spend their heat on growing | A6 |
+| Where the energy of light goes in redshift | light does work on the growing quanta: the energy is not lost but goes into their growth | A6 |
+| Accelerating expansion without dark energy | clocks run slower in walls than in voids | A5, A9 |
+| Vacuum energy does not gravitate | it is uniform, so it compresses nothing | A4 |
+| Gravitational waves have only two polarizations | the medium is dynamically incompressible | A8 |
+| Light and gravitational waves: spin 1 and spin 2 | rotation and shear | A7 |
+| Maxwell's equations | the rotation wave of the quanta | A7, A11 |
+| The photon is massless, rotating planets have no magnetic field of their own | the quanta rotate without friction | A11 |
+| Light and gravitational waves travel at exactly the same speed | inertia comes from elastic energy | A12 |
+| Light comes in portions (E = hf) | the rotation of the quanta changes in units of ħ | A13 |
+| Charge is an integer | the number of twists is an integer | A10 |
+| Black holes without information loss | nothing crosses the horizon | A1, A5 |
+
 ## Predictions and measurements
 
 | Quantity | QSC prediction | Standard / measured | Relation |
@@ -168,8 +208,14 @@ timeline
 | Shapiro delay (γ) | 1 | 1 ± 2·10⁻⁵ | agrees |
 | Geodetic precession (Gravity Probe B) | 6606 mas/yr | 6602 ± 18 | agrees |
 | Frame dragging (Gravity Probe B) | ~39 mas/yr | 37.2 ± 7.2 | agrees, with a condition |
-| Speed of gravitational waves | c | c (10⁻¹⁵) | agrees, with a condition |
+| Speed of gravitational waves | c (A12) | c (10⁻¹⁵) | agrees |
 | Gravitational-wave polarization | only + and × | only + and × | agrees, with a condition |
+| Speed of light vs. gravitational waves | exactly equal (A12) | equal to within 10⁻¹⁵ | agrees |
+| Photon mass | 0 (A11) | < 10⁻¹⁸ eV | agrees |
+| Magnetic field of a rotating neutral body | none (A11) | none | agrees |
+| Energy of a portion of light | E = ħω (A13) | E = hf | agrees |
+| Gravitational effect of vacuum energy | none (uniform, compresses nothing) | ~10¹²³ times smaller than predicted | agrees |
+| Magnetic monopole | must exist | not found | testable |
 | Cooling of the background radiation | T ∝ (1+z) | T ∝ (1+z) | agrees |
 | Age of the universe (walls) | 13–15 billion years | 13.8 billion years | agrees |
 | Age of the universe (space average) | 17–19 billion years | a single age | new prediction |
@@ -188,24 +234,29 @@ Some measured values still need to be checked against sources; see the end of [`
 3. **The Hubble constant depends on the environment along the line of sight**: where light crosses more voids, expansion appears faster.
 4. **Gravitational-wave echoes** after black-hole mergers, if the quanta have a minimum size (open LIGO–Virgo–KAGRA data).
 5. **No primordial gravitational-wave background** from before the quanta appeared.
-6. **Lattice structure at extreme energies**: the highest-energy gamma photons may arrive slightly late (LHAASO, CTA).
+6. **Lattice structure at extreme energies**: the highest-energy gamma photons may arrive slightly late, with a delay growing as the square of the energy (LHAASO, CTA).
 7. **The frame-dragging ratio** may differ from GR if the shear and compression couplings are independent (LARES-2).
 8. **Dark-matter particles** (option A) can only have masses corresponding to stable knot types (XENONnT, LZ).
 9. **The acceleration threshold of galaxies** (option B) is tied to the expansion rate: a₀ ≈ cH₀/2π, so galaxies in earlier epochs should show a different threshold.
+10. **Magnetic monopoles must exist**, because the rotation of the quanta is an angle that closes on itself (MoEDAL, IceCube).
+11. **Light and gravitational waves share the same lattice correction**: with the same ℓ, only in quadratic (and higher even) terms, with no linear term.
 
 ## Open questions
 
 - What produces the 1/r fall-off of the compression? Ordinary elastic displacement does not; a steady energy exchange proportional to mass does.
 - Can the ~35% clock-rate difference between walls and voids be derived?
+- Why are the constants of nature stable? The quanta grow while matter does not (A9), yet the fine-structure constant is constant to at least one part in a million (quasars, the Oklo reactor) and G changes by less than about 10⁻¹² per year. This needs an explanation, for example that matter always measures itself against the local quanta.
 - Which knot types are stable, and do they match the measured particle families?
+- Why is ħ the unit of rotation of the space quanta, and why is it the same for every particle? Can the quantization of charge be derived from the topology of the knots?
 - Can the dark-to-ordinary matter ratio of 5.4 be derived from knot formation, or the threshold a₀ ≈ cH₀/2π from the growth of the quanta?
 
 ## Reproducing the results
 
 ```bash
-pip install mpmath numpy scipy pandas
+pip install mpmath numpy scipy pandas sympy
 python scripts/gravitacio.py          # Mercury perihelion and light deflection
 python scripts/szupernova.py <path>   # Pantheon+ fits (see scripts/README.md)
+python scripts/elektromagnesesseg.py  # light as a rotation wave, Maxwell, E = hf
 python scripts/abrak.py               # regenerate the figures
 python scripts/abrak_en.py            # English versions of the figures
 ```
@@ -216,6 +267,7 @@ The aim of the conjecture is not to prove its author right but to find out wheth
 
 - comparing the predictions with real data (echo searches, environment dependence of the Hubble constant);
 - working out the 1/r compression and the knot types mathematically;
+- deriving the quantization of charge and the rotation unit ħ from the topology of the knots;
 - reporting errors in the calculations.
 
 Comments, refutations and corrections are welcome as issues or pull requests.

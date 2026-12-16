@@ -85,6 +85,18 @@ The first full numerical check. Main results:
 - Dark matter: two possible explanations (uncharged knots, or a quantum-size effect).
 - Far future: matter survives as frozen islands; black-hole evaporation may stop.
 
+### 16 December 2026 – Light as a rotation wave
+
+- Light and gravitational waves are two vibration modes of the same medium: a gravitational wave is shear of the quanta, light is their own rotation (new A7).
+- It follows that gravitational waves have spin 2 and light spin 1, and the rotational part gives exactly Maxwell's equations.
+- A11: the quanta rotate without friction. This is the masslessness of the photon and also the reason why rotating neutral bodies have no magnetic field.
+- A12: the inertia of the medium comes from its elastic energy, so light and gravitational waves travel at exactly the same speed.
+- A13: the rotation of a space quantum changes in units of ħ. E = hf follows: the portions belong to space, not to light. This is a refined form of the 2019 idea that light "hops" from quantum to quantum.
+- Vacuum energy does not gravitate, because it is uniform and compresses nothing.
+- In redshift the energy of light is not lost: it does work on the growing quanta.
+- New open question: why the constants of nature are stable when the quanta grow but matter does not.
+- New prediction: magnetic monopoles must exist.
+
 ## What was dropped or changed
 
 | Statement | Version | What happened |
@@ -92,9 +104,11 @@ The first full numerical check. Main results:
 | Gravity weakens over time | 2025.06 | dropped: gravity depends only on size ratios; lunar laser ranging also rules it out |
 | Transparency threshold at today's 2.7 K | 2025.06 | changed: the threshold is about 3000 K |
 | Light "from the future" | 2025.12 | dropped: it violates causality |
-| Magnetic–gravitational coupling | 2025.12 | open: no numerical prediction, measured limits are strict |
+| Magnetic–gravitational coupling | 2025.12 | dropped: by A11 rotation creates no magnetic field, in agreement with measurements |
 | Uniform growth of the universe (ℓ ∝ t) | 2026.06 | dropped: excluded by supernovae (Δχ² = 104) |
 | Acceleration from a global drift of time scales | 2026.06 | dropped: the apparent exponent always stays below 1 |
 | Matter as a substance independent of the quanta that displaces them | 2026.12.15 | changed: matter is a knot of the medium (A10) |
 | "Gaps" between quanta | animation, 2026.12.14 | corrected: the quanta fit without gaps |
 | Gravity purely from the size gradient | 2025.06 | refined: falling is caused by the gradient of the excitation-transfer rate |
+| Light as an excitation travelling through the interior of the quanta (A7) | 2026.12.15 | changed: light is a wave of the quanta's own rotation |
+| Light comes in portions because space is discrete | undated | refined: because the rotation of the quanta is discrete (A13); a lattice alone is not enough |

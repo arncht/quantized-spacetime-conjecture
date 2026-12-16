@@ -251,6 +251,54 @@ b+= [poly(wave,LINE,'none',2),txt(330,485,'a háttérsugárzás hullámhossza a 
 b+= [txt(30,40,'Távoli jövő: befagyott, belül működő anyag-szigetek egy hideg, óriási kvantumokból álló térben.',13,TXT),
      txt(30,60,'Sorban elnémul a gamma-, röntgen-, látható és rádiósugárzás. A fekete lyukak párolgása is leállhat.',13,MUTE)]
 files['11-tavoli-jovo.svg']=svg('\n'.join(b),title='Távoli jövő')
+# 12 fény és elektromágnesesség
+def spinq(x,y,r,ang,col=LIGHT):
+    return circ(x,y,r,LINE,'none',1.3)+line(x,y,x+r*math.cos(ang),y+r*math.sin(ang),col,2.2)+circ(x+r*math.cos(ang),y+r*math.sin(ang),2.2,col,col)
+def turn(x,y,rad,col=LIGHT):
+    a0,a1=math.radians(-210),math.radians(70)
+    p=[(x+rad*math.cos(a0+(a1-a0)*i/24),y+rad*math.sin(a0+(a1-a0)*i/24)) for i in range(25)]
+    hx,hy=p[-1]; t=a1; dx,dy=-math.sin(t),math.cos(t); L=5
+    return poly(p,col,'none',1.7)+poly([(hx-L*dx-L*0.7*math.cos(t),hy-L*dy-L*0.7*math.sin(t)),(hx,hy),(hx-L*dx+L*0.7*math.cos(t),hy-L*dy+L*0.7*math.sin(t))],col,'none',1.7)
+H12=620
+b=[]
+# A: nyírási hullám (keresztirányú, hézagmentes)
+xs=[30+i*26 for i in range(14)]; ys=[95,125,155]
+dsp=lambda x:10*math.sin(2*math.pi*(x-30)/180)
+for y in ys: b.append(poly([(x,y+dsp(x)) for x in range(30,30+13*26+1,2)],LINE,'none',1.5))
+for x in xs: b.append(line(x,ys[0]+dsp(x),x,ys[-1]+dsp(x),LINE,1.5))
+b+=[arrow(300,190,370,190,MUTE,1.6),txt(30,55,'nyíródás → gravitációs hullám (spin-2)',15,TXT),txt(30,195,'a kvantumok alakja változik',13,MUTE)]
+# B: forgási hullám
+for i in range(11):
+    x=438+i*31; a=-math.pi/2+1.0*math.sin(2*math.pi*i/7)
+    b.append(spinq(x,125,13,a))
+b+=[arrow(700,190,770,190,MUTE,1.6),txt(425,55,'elfordulás → fény (spin-1)',15,LIGHT),txt(425,195,'alakjuk marad, csak elfordulnak',13,MUTE)]
+b.append(line(400,40,400,205,MUTE,1,0.5,'4 5'))
+b.append(line(20,222,780,222,MUTE,1,0.5,'4 5'))
+b.append(line(400,240,400,570,MUTE,1,0.5,'4 5'))
+# C: elektromos tér
+cx,cy=200,425
+for m in range(12):
+    t=2*math.pi*(m+0.5)/12
+    b.append(line(cx+28*math.cos(t),cy+28*math.sin(t),cx+140*math.cos(t),cy+140*math.sin(t),LIGHT,1.2,0.45,'3 5'))
+b.append(knot(cx,cy,22))
+for rr,n,ph in [(62,6,0),(110,12,0.5)]:
+    for m in range(n):
+        t=2*math.pi*(m+ph)/n; x=cx+rr*math.cos(t); y=cy+rr*math.sin(t)
+        b.append(circ(x,y,13,LINE,'none',1.3)); b.append(turn(x,y,7.5))
+b+=[txt(30,255,'töltés körül: a kvantumok egyenletesen forognak',14,TXT),txt(30,274,'→ elektromos tér (E ∝ forgási sebesség)',13,LIGHT)]
+# D: mágneses tér
+cx,cy=600,425
+for rr in (50,90,130):
+    b.append(circ(cx,cy,rr,LIGHT,'none',1.6,0.8,'6 5'))
+for gx in range(-4,5):
+    for gy in range(-4,5):
+        x=cx+gx*34+(17 if gy%2 else 0); y=cy+gy*30; r=math.hypot(x-cx,y-cy)
+        if r<26 or r>128: continue
+        b.append(spinq(x,y,11,-math.pi/2+2.4*(1-r/130)))
+b+=[circ(cx,cy,13,MAT,MAT),circ(cx,cy,4,BG,BG),
+    txt(425,255,'áram körül: az elfordulás helyről helyre változik',14,TXT),txt(425,274,'→ örvény = mágneses tér (B ∝ rot φ)',13,LIGHT)]
+b.append(txt(400,600,'Forgásegység ħ  →  a fény adagokban jön: E = hf',14,MUTE,'middle'))
+files['12-elektromagnesesseg.svg']=svg('\n'.join(b),h=H12,title='Fény és elektromágnesesség')
 for n,c in files.items():
     open(os.path.join(OUT,n),'w').write(c)
 print(len(files),'files')
