@@ -97,6 +97,39 @@ Az első teljes számszerű ellenőrzés. Fő eredmények:
 - Új nyitott kérdés: miért stabilak a természeti állandók, ha a kvantumok nőnek, az anyag pedig nem.
 - Új jóslat: mágneses monopólusoknak létezniük kell.
 
+### 2026. december 16. – Az állítások felülvizsgálata
+
+Egy kritikai átnézés után a leírás élesebben elválasztja a feltevést a levezetett eredménytől.
+
+- A Schwarzschild-metrika bemenő feltevés, nem a közegből levezetett eredmény; a naprendszerbeli egyezések ebből következnek.
+- A gravitációs hullám spin-2 jellege nem jön ki: a leírt közeg nyírási hulláma spin-1. Ez a legfontosabb nyitott probléma.
+- Az energia/perdület = ω arányt a program most a QSC Lagrange-függvényéből számolja; korábban bemenő adatként szerepelt.
+- A szupernóva-táblázat minden sora reprodukálható a szkripttel.
+
+### 2026. december 16. – Az egyenletek eredetének ellenőrzése
+
+- A mozgásegyenletek most közvetlenül az energiafüggvényből származnak. A diszperziós egyenletben μ + κ helyett μ + κ/2 a helyes.
+- A sugárirányú méretarány √u, nem u: csak így áll össze a Schwarzschild-metrika és a helyben mindig c fénysebesség. Az óra és a méret tehát ugyanabban az arányban csökken.
+- Külön szerepel a koordináta-, a helyi és a vöröseltolódással súlyozott gyorsulás.
+- A fénykijutási idő képlete valójában a teknőckoordináta volt; a kettő most külön szerepel.
+- A lineáris hődiffúzió másodrendben hibás: a Merkúrra 21,49″/évszázadot ad.
+- A szupernóva-illesztésben a Timescape-ág is ugyanúgy kezeli a kétféle vöröseltolódást, mint a többi modell: Δχ² = 6,3 helyett 5,1.
+- Az azonos hullámsebességből nem következik azonos elhajlás; a közös metrika külön feltevés.
+- A 4·10⁻²⁶ m-es mérethatár a legegyszerűbb rácsmodellből jön, nem általános mérési korlát.
+- A vöröseltolódás energiamérlegének csak az egyik fele van meg: a fogadó oldal egyenlete hiányzik.
+- A11: a κ = 0 feltétel rugalmas merevség hiánya, nem súrlódásmentesség, és még nem a teljes mértékszimmetria; ahhoz skalárpotenciál is kell.
+- A vákuumenergiáról csak az látszik, hogy nem kelt helyi vonzást; a tágulásra gyakorolt hatása nyitott.
+- Az általános E = hf levezetésének állítása visszavonva. Ami megmarad: körkörösen poláros hullámnál az energia/perdület = ω, ezért ha ennek a hullámnak a perdülete ħ-sal változik, az energiája ħω-val. Az A13 vizsgálandó feltevés marad; hiányzik az átmenet az egyes térkvantumokról az egész hullámra.
+- A kvantumok megjelenésére a hőmérsékleti plafon legkorábbi, nem legkésőbbi időpontot ad (~2–4 s, ha ma 4·10⁻²⁶ m-esek). A ma is Planck-méretű kvantum nem fér össze az ℓ ∝ 1/T szabállyal és a Planck-hossznyi legkisebb mérettel.
+- A friss gammakitörés-mérések (LHAASO, GRB 221009A) a legegyszerűbb rácsmodellben (η = 1/8) legfeljebb 1,1·10⁻²⁷ m-es kvantumot engednének meg. Ez ütközött az ℓ ∝ 1/T szabály, a Planck-hossznyi legkisebb méret és az A10 együttesével, amelyekből legalább 1,1·10⁻²³ m jön ki.
+- **Döntés:** a rácsmodell kikerült a QSC állításai közül, mert nem a közegből következett. A gammakitörések így csak az η·ℓ₀² szorzatot korlátozzák. A mikroszkopikus terjedési törvény nyitott; meg kell magyarázni, miért szinte diszperziómentes a szemcsés tér (η ≲ 10⁻⁹).
+- A 6. és a 11. jóslat feltételes kutatási lehetőség lett. A visszhangok és a távoli jövő számai most az alsó mérethatárra épülnek.
+- Xi és Shu 2025-ös elemzése kikerült a korlátok közül, mert a cikk átszámítása nem következetes.
+- A11 csak a puszta mechanikai forgásból eredő mágneses teret zárja ki, a belső áramokét nem.
+- A rácson a legnagyobb frekvencia c/(πℓ); a határ csak az újonnan kibocsátott fényre vonatkozik.
+- A fekete lyukak párolgási idői a szokásos Hawking-sugárzást tételezik fel, ami a horizont nélküli változatra nincs kidolgozva.
+- A README teljes egészében közérthető bemutató lett; a feltevések, képletek, mérési táblázatok és szakmai kérdések a [`reszletek.md`](reszletek.md) fájlba kerültek.
+
 ## Ami kiesett vagy módosult
 
 | Állítás | Változat | Mi történt vele |
@@ -112,3 +145,13 @@ Az első teljes számszerű ellenőrzés. Fő eredmények:
 | Gravitáció pusztán a méretgradiensből | 2025.06 | pontosítva: az esést a gerjesztés-átadás ütemének gradiense okozza |
 | A fény a kvantumok belsején át terjedő gerjesztés (A7) | 2026.12.15 | módosult: a fény a kvantumok saját elfordulásának hulláma |
 | A fény adagossága a tér diszkrétségéből | dátum nélkül | pontosítva: a kvantumok forgásának diszkrétségéből (A13), a puszta rácsosság nem elég |
+| Az E = hf következik az A13-ból | 2026.12.16 | visszavonva: csak feltételes kapcsolat van, az általános levezetés hiányzik |
+| A gravitációs hullám spin-2 jellege magától adódik | 2026.12.16 | visszavonva: a közeg nyírási hulláma spin-1; nyitott probléma |
+| Mágneses monopólusoknak létezniük kell | 2026.12.16 | visszavonva mint jóslat: az is nyitott, hogy a közeg megengedi-e |
+| A Planck-tömeg felett megszűnik a hullámtermészet | 2026.12.16 | kiesett: az anyaghullám hossza h/p, nem a Compton-hullámhossz |
+| Newton törvénye: g = −(c²/2)∇ln u | 2026.12.16 | javítva: g = −(c²/2)∇u; koordináta szerinti gradienssel a kettő csak gyenge térben egyezik |
+| Sugárirányú méretarány: ℓ/ℓ∞ = u, az óra ennek négyzetgyöke | 2026.12.14 | javítva: ℓ/ℓ∞ = √u, az óra ugyanennyi |
+| Visszhangok 0,04–0,5 s késéssel | 2026.12.14 | javítva: a Planck-hossznyi legkisebb méretből és az alsó mérethatárból legalább kb. 0,011–0,15 s következik |
+| A kvantumok ma legfeljebb 4·10⁻²⁶ m-esek | 2026.12.14 | visszavonva: a korlát az η = 1/8 rácsmodellből jött; helyette alsó korlát van, ~10⁻²³ m |
+| A nagy energiájú fény késik, a gravitációs hullám hasonlóan | 2026.12.14 | visszavonva mint jóslat: a terjedési törvény nyitott (6. és 11. pont) |
+| Az 1/r lecsengést állandósult hődiffúzió adja | 2026.12 | részben kiesett: csak első rendben működik |

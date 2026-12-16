@@ -97,6 +97,39 @@ The first full numerical check. Main results:
 - New open question: why the constants of nature are stable when the quanta grow but matter does not.
 - New prediction: magnetic monopoles must exist.
 
+### 16 December 2026 – Review of the claims
+
+After a critical review, the text separates assumptions from derived results more sharply.
+
+- The Schwarzschild metric is an input assumption, not a result derived from the medium; the Solar System agreements follow from it.
+- The spin 2 character of gravitational waves does not follow: the shear wave of the medium as described is spin 1. This is the most important open problem.
+- The program now computes the ratio energy/angular momentum = ω from the QSC Lagrangian; previously it was put in by hand.
+- Every row of the supernova table can be reproduced with the script.
+
+### 16 December 2026 – Checking where the equations come from
+
+- The equations of motion now come directly from the energy function. In the dispersion relation μ + κ/2 is correct, not μ + κ.
+- The radial size ratio is √u, not u: only this is consistent with both the Schwarzschild metric and a local speed of light that is always c. Clock and size therefore decrease in the same ratio.
+- Coordinate, local and redshift-weighted accelerations are now listed separately.
+- The formula for the light escape time was in fact the tortoise coordinate; the two are now separate.
+- Linear heat diffusion fails at second order: it gives 21.49″/century for Mercury.
+- In the supernova fit the Timescape branch now treats the two kinds of redshift like the other models: Δχ² = 5.1 instead of 6.3.
+- Equal wave speeds do not imply equal bending; the common metric is a separate assumption.
+- The size limit of 4·10⁻²⁶ m comes from the simplest lattice model; it is not a general measured bound.
+- Only one half of the energy balance of redshift exists: the equation for the receiving side is missing.
+- A11: κ = 0 means the absence of an elastic stiffness, not of friction, and is not yet the full gauge symmetry, which also needs a scalar potential.
+- For vacuum energy it only follows that it causes no local attraction; its effect on expansion is open.
+- The claim of a general derivation of E = hf is withdrawn. What remains: for a circularly polarized wave energy/angular momentum = ω, so if the angular momentum of this wave changes by ħ, its energy changes by ħω. A13 remains an assumption to be examined; the step from single space quanta to the whole wave is missing.
+- The temperature ceiling gives an earliest, not a latest, time for the appearance of the quanta (~2–4 s if they are 4·10⁻²⁶ m today). Planck-size quanta today are not compatible with the rule ℓ ∝ 1/T and a minimum size of one Planck length.
+- In the simplest lattice model (η = 1/8), recent gamma-ray burst measurements (LHAASO, GRB 221009A) would allow quanta of at most 1.1·10⁻²⁷ m. This conflicted with the combination of the rule ℓ ∝ 1/T, a minimum size of one Planck length and A10, which together give at least 1.1·10⁻²³ m.
+- **Decision:** the lattice model is no longer a claim of QSC, because it did not follow from the medium. Gamma-ray bursts therefore bound only the combination η·ℓ₀². The microscopic propagation law is open; it has to be explained why granular space is almost free of dispersion (η ≲ 10⁻⁹).
+- Predictions 6 and 11 became conditional research possibilities. The numbers for echoes and the far future now rest on the lower size limit.
+- The 2025 analysis by Xi and Shu was removed from the bounds, because the conversion in the paper is not consistent.
+- A11 only rules out a magnetic field from mere mechanical rotation, not one from internal currents.
+- The highest frequency on the lattice is c/(πℓ); the limit applies only to newly emitted light.
+- The evaporation times of black holes assume ordinary Hawking radiation, which has not been worked out for the horizonless version.
+- The README became a popular introduction throughout; the assumptions, formulas, measurement tables and technical questions moved to [`details.md`](details.md).
+
 ## What was dropped or changed
 
 | Statement | Version | What happened |
@@ -112,3 +145,13 @@ The first full numerical check. Main results:
 | Gravity purely from the size gradient | 2025.06 | refined: falling is caused by the gradient of the excitation-transfer rate |
 | Light as an excitation travelling through the interior of the quanta (A7) | 2026.12.15 | changed: light is a wave of the quanta's own rotation |
 | Light comes in portions because space is discrete | undated | refined: because the rotation of the quanta is discrete (A13); a lattice alone is not enough |
+| E = hf follows from A13 | 2026.12.16 | withdrawn: there is only a conditional link, the general derivation is missing |
+| The spin 2 character of gravitational waves follows by itself | 2026.12.16 | withdrawn: the shear wave of the medium is spin 1; open problem |
+| Magnetic monopoles must exist | 2026.12.16 | withdrawn as a prediction: whether the medium allows them is also open |
+| Wave nature ends above the Planck mass | 2026.12.16 | dropped: the length of the matter wave is h/p, not the Compton wavelength |
+| Newton's law: g = −(c²/2)∇ln u | 2026.12.16 | corrected: g = −(c²/2)∇u; with the coordinate gradient the two agree only in weak fields |
+| Radial size ratio: ℓ/ℓ∞ = u, with the clock as its square root | 2026.12.14 | corrected: ℓ/ℓ∞ = √u, and the clock is the same |
+| Echoes delayed by 0.04–0.5 s | 2026.12.14 | corrected: a minimum size of one Planck length and the lower size limit imply at least about 0.011–0.15 s |
+| Quanta are at most 4·10⁻²⁶ m today | 2026.12.14 | withdrawn: the bound came from the η = 1/8 lattice model; it is replaced by a lower bound, ~10⁻²³ m |
+| High-energy light is delayed, and gravitational waves similarly | 2026.12.14 | withdrawn as a prediction: the propagation law is open (items 6 and 11) |
+| The 1/r fall-off comes from steady heat diffusion | 2026.12 | partly dropped: works only to first order |
