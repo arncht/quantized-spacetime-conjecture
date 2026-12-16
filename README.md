@@ -30,6 +30,12 @@ The project is not a finished physical theory but an open, continuously evolving
 - It explains the accelerating expansion without dark energy: clocks run slower in matter-rich regions (walls) than in voids. On 1580 Pantheon+ supernovae this falls short of the standard model by only Δχ² = 6.3.
 - It makes seven new predictions not contained in the standard model, and no calculation conflicts with a measured value.
 
+## What does "quantum" mean here?
+
+In QSC, a quantum is an elementary structural unit of space. The conjecture is based on the idea that space is not continuous but made of discrete units. These are not particles located in space, but the constituents of space itself.
+
+Quantization therefore refers to the structure of space, not to a quantum-mechanical presupposition. The long-term goal is to examine whether quantum mechanics and macroscopic physics can be traced back to the same simple physical principles.
+
 ## Assumptions
 
 | Label | Assumption |

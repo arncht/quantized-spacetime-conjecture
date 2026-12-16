@@ -30,6 +30,12 @@ A projekt nem egy kész fizikai elmélet, hanem e gondolat mentén végzett nyí
 - A gyorsuló tágulásra sötét energia nélkül ad magyarázatot: az anyagban gazdag régiókban (falak) lassabbak az órák, mint az üregekben. A 1580 Pantheon+ szupernóván ez Δχ² = 6,3-mal marad el a standard modelltől.
 - Hét új, a standard modellben nem szereplő jóslatot ad, és egyik számítás sem ütközik mért értékkel.
 
+## Mit jelent itt a kvantum?
+
+A QSC-ben a kvantum a tér elemi szerkezeti egységét jelenti. A sejtés alapja, hogy a tér nem folytonos, hanem diszkrét egységekből áll. Ezek nem a térben elhelyezkedő részecskék, hanem magának a térnek az alkotóelemei.
+
+A kvantáltság tehát a tér szerkezetére vonatkozik, nem kvantummechanikai előfeltevésre. A távlati cél annak vizsgálata, hogy a kvantummechanika és a makroszkopikus fizika visszavezethető-e ugyanazon egyszerű fizikai elvekre.
+
 ## Alapfeltevések
 
 | Jel | Feltevés |
